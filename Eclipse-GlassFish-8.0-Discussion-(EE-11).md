@@ -2,6 +2,18 @@
 ***
 _Use this page to discuss proposals for Eclipse GlassFish 8.0 API. The primary goal of this release is to add support for Jakarta EE 11. Support for other features and changes are under discussion._
 
+## Improving and Modernizing the Codebase
+
+* Required support for latest JDKs, dropping obsoleted. JDK17 or 21 as the minimum for GF8, it depends also on JEE11.
+* Dropping SecurityManager support (even now it is not good).
+* Rewrite JMX support
+* Reanalyze and rewrite auditlog
+* Fix especially any discovered security issues
+
+## Java Module Support
+
+GlassFish7 has to use several --add-opens to be able to work. If all modules would have proper module-info.java, it should not be necessary and maybe we even could remove the reflection in ClassGenerator. I am not sure, but would be the OSGi useful then?
+
 ## MicroProfile
 
 There's some consensus about the need to discuss MicroProfile support, but there are discussions around the details needed. Which existing components to use? How to integrate? Etc.
