@@ -14,6 +14,12 @@ _Use this page to discuss proposals for Eclipse GlassFish 8.0 API. The primary g
 
 GlassFish7 has to use several --add-opens to be able to work. If all modules would have proper module-info.java, it should not be necessary and maybe we even could remove the reflection in ClassGenerator. I am not sure, but would be the OSGi useful then?
 
+## Break out projects 
+
+Several implementations of APIs, such as Mojarra and Jersey have always been developed in standalone projects. Others, among which Authentication, Authorization and Transactions have not.
+
+Authorization has recently been extracted from GlassFish into the [Exousia](https://github.com/eclipse-ee4j/exousia) project. In order to promote separation of concern, clear module boundaries, and re-use in others projects, we should do the same for Authentication and Transactions at least.
+
 ## MicroProfile
 
 There's some consensus about the need to discuss MicroProfile support, but there are discussions around the details needed. Which existing components to use? How to integrate? Etc.
