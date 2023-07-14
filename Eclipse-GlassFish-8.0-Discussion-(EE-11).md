@@ -45,6 +45,8 @@ GlassFish 7 currently supports (in green) several APIs of the MicroProfile platf
 
 All the components shown were trivial to add to GlassFish. Specifically MP Config (functions standalone) and MP JWT (builds on top of Jakarta Security) are trivial to add.
 
+**Update:** REST Client added in 7.0.6
+
 ### Future situation
 
 Addition of additional components such as Tracing requires more integration, and therefor warrant more discussion. There are several questions.
@@ -58,6 +60,8 @@ Do we create a separate distribution that excluded MicroProfile?
 ## Docker Images
 
 Requested multiple times, but not yet provided are standard docker images for GlassFish. There are multiple questions here, such as which OS to base on, which JDK (variant), and which features we offer beyond just having GF started and available on a port.
+
+**In progress:** https://github.com/docker-library/official-images/pull/14107
 
 ## New Admin Console
 
