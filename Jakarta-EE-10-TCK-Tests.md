@@ -13,10 +13,24 @@ In 2022 we were able to run all TCK tests on private computers in addition to th
 
 Since then we made some changes, so now we are not using a bash script any more, but all TCK tests were integrated to the GlassFish build.
 
+Some of TCK sets have a _standalone_ and a _platform_ variant of execution. That is because the whole TCK Platform package is really huge amount of tests and quite complicated and old piece of software containing around 40 000 of integration tests. The TCK Team started first gained some control over the project, then started stabilizing it and finally they started with the refactoring which is still in progress. But that did not stop Jakarta EE evolution, so with the release of Jakarta EE 10 we had some pieces twice while there is an effort to keep them synchronized and consistent.
+
 ### Application Client
 
-* 50 tests, build takes around 6 minutes.
+* 50 tests, 6 minutes.
  
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ApplicationClientITest
+```
+### Authorization
+
+* 40 tests, 10 minutes.
+
+Standalone variant:
+```
+mvn clean install -Ptck -pl :jakarta-authorization-tck,:glassfish-external-tck-authorization
+```
+Platform variant:
+```
+mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=AuthorizationITest
 ```
