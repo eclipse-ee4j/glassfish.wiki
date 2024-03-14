@@ -22,6 +22,14 @@ Some of TCK sets have a _standalone_ and a _platform_ variant of execution. That
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ApplicationClientITest
 ```
+### Authentication
+
+* 68 tests, 17 minutes.
+
+```
+mvn clean install -Ptck -pl :jakarta-authentication-tck,:glassfish-external-tck-authentication
+```
+
 ### Authorization
 
 * 40 tests, 10 minutes.
