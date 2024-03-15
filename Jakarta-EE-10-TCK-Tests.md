@@ -50,3 +50,10 @@ Platform variant:
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=AuthorizationITest
 ```
+### CDI, Contexts and Dependency Injection
+
+* 1833 tests, 18 minutes.
+```
+mvn clean install -amd -fae -Ptck -pl :glassfish-external-tck-cdi-parent
+```
+
