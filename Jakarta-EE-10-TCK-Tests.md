@@ -110,9 +110,14 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=EjbITest#ejb32 # 825 
 
 ### EL, Expression Language
 
-* 350 tests, 10 minutes.
+Standalone variant, 350 tests, 10 minutes.
 ```
 mvn clean install -Ptck -pl :jakarta-expression-language-tck,:glassfish-external-tck-expression-language
+```
+
+Platform variant, 695 tests, 33 minutes.
+```
+mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ExpressionLanguageITest
 ```
 
 ### Faces
@@ -151,11 +156,27 @@ mvn clean install -Ptck -pl :jakarta-pages-tck,:glassfish-external-tck-pages
 mvn clean install -Ptck -pl :jakarta-pages-tags-tck,:glassfish-external-tck-pages-tags
 ```
 
+### Persistence
+
+```
+mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#appManaged # 1749 tests, 5-6 hours.
+mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#appManagedNoTx # 1887 tests, 5-6 hours.
+mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#pmServlet # 1895 tests, 96 minutes.
+mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#puServlet # 1885 tests, 2 hours.
+mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#stateful3 # 1749 tests, 2-3 hours.
+mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#stateless3 # 1897 tests, 160 minutes.
+```
+
 ### REST
 
-* 2789 tests, 8 minutes.
+Standalone variant, 2789 tests, 8 minutes.
 ```
 mvn clean install -Ptck -pl :jakarta-rest-tck,:glassfish-external-tck-rest
+```
+
+Platform variant, 138 tests, 16 minutes.
+```
+mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ExpressionLanguageITest
 ```
 
 ### Servlet
