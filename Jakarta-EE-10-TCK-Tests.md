@@ -15,6 +15,8 @@ Since then we made some changes, so now we are not using a bash script any more,
 
 Some of TCK sets have a _standalone_ and a _platform_ variant of execution. That is because the whole TCK Platform package is really huge amount of tests and quite complicated and old piece of software containing around 40 000 of integration tests. The TCK Team first gained some control over the project, then stabilized it and finally they started with the refactoring which is still in progress. But that did not stop Jakarta EE evolution, so with the release of Jakarta EE 10 we had some pieces twice while there is an effort to keep them synchronized and consistent.
 
+# Parts of the TCK Set
+
 ### Activation
 
 * 93 tests, 1 minute.
@@ -222,6 +224,19 @@ Platform variant, 735 tests, 60 minutes.
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ServletITest
 ```
+### SOAP Webservices
+
+```
+mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=WebservicesITest#webservices12 # 242 tests, 96 minutes.
+mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=WebservicesITest#webservices13 # 53 tests, 27 minutes.
+```
+
+### Transactions
+
+```
+mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=TransactionsITest#jta # 141 tests, 17 minutes.
+mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=TransactionsITest#xa # 66 tests, 10 minutes.
+```
 
 ### Validation
 
@@ -232,17 +247,21 @@ mvn clean install -Ptck -pl :glassfish-external-tck-validation
 
 ### WebSocket
 
-* 737 tests, 5 minutes.
+Standalone variant, 737 tests, 5 minutes.
 ```
 mvn clean install -Ptck -pl :jakarta-websocket-tck,:glassfish-external-tck-websocket
 ```
 
-## Other and Remaining
+Platform variant, 748 tests, 80 minutes.
+```
+mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=WebsocketITest
+```
+
+### Other and Remaining
 
 * The IntegrationITest joins three not too large blocks to one. Even this way every block can be executed individually.
 * These three parts are Integration, Samples and Signature test.
 * 34 tests, 8 minutes.
-
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=IntegrationITest#integration # 18 tests, 7 minutes.
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=IntegrationITest#samples # 12 tests, 7 minutes.
