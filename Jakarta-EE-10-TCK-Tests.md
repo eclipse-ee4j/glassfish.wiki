@@ -13,7 +13,7 @@ In 2022 we were able to run all TCK tests on private computers in addition to th
 
 Since then we made some changes, so now we are not using a bash script any more, but all TCK tests were integrated to the GlassFish build.
 
-Some of TCK sets have a _standalone_ and a _platform_ variant of execution. That is because the whole TCK Platform package is really huge amount of tests and quite complicated and old piece of software containing around 40 000 of integration tests. The TCK Team started first gained some control over the project, then started stabilizing it and finally they started with the refactoring which is still in progress. But that did not stop Jakarta EE evolution, so with the release of Jakarta EE 10 we had some pieces twice while there is an effort to keep them synchronized and consistent.
+Some of TCK sets have a _standalone_ and a _platform_ variant of execution. That is because the whole TCK Platform package is really huge amount of tests and quite complicated and old piece of software containing around 40 000 of integration tests. The TCK Team first gained some control over the project, then stabilized it and finally they started with the refactoring which is still in progress. But that did not stop Jakarta EE evolution, so with the release of Jakarta EE 10 we had some pieces twice while there is an effort to keep them synchronized and consistent.
 
 ### Activation
 
@@ -30,6 +30,7 @@ mvn clean install -Ptck -pl :jakarta-activation-tck,:glassfish-external-tck-acti
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ApplicationClientITest
 ```
+
 ### Authentication
 
 * 68 tests, 17 minutes.
@@ -40,16 +41,15 @@ mvn clean install -Ptck -pl :jakarta-authentication-tck,:glassfish-external-tck-
 
 ### Authorization
 
-* 40 tests, 10 minutes.
-
-Standalone variant:
+Standalone variant, 34 tests, 4 minutes:
 ```
 mvn clean install -Ptck -pl :jakarta-authorization-tck,:glassfish-external-tck-authorization
 ```
-Platform variant:
+Platform variant, 40 tests, 10 minutes:
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=AuthorizationITest
 ```
+
 ### CDI, Contexts and Dependency Injection
 
 * 1833 tests, 18 minutes.
@@ -57,3 +57,28 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=AuthorizationITest
 mvn clean install -amd -fae -Ptck -pl :glassfish-external-tck-cdi-parent
 ```
 
+### Concurrency
+
+* 196 tests, 3 minutes.
+```
+mvn clean install -Ptck -pl :glassfish-external-tck-concurrency
+```
+
+### Connectors
+
+Standalone variant, 133 tests, 7 minutes:
+```
+mvn clean install -Ptck -pl :jakarta-connectors-tck,:glassfish-external-tck-connectors
+```
+Platform variant, 477 tests, 33 minutes.
+
+```
+mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ConnectorITest
+```
+
+### EL, Expression Language
+
+* 350 tests, 10 minutes.
+```
+mvn clean install -Ptck -pl :jakarta-expression-language-tck,:glassfish-external-tck-expression-language
+```
