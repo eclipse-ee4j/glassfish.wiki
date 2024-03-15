@@ -104,3 +104,37 @@ mvn clean install -amd -fae -Ptck -pl :glassfish-external-tck-microprofile
 mvn clean install -Ptck -pl :jakarta-pages-tck,:glassfish-external-tck-pages
 ```
 
+### Pages - Tags
+
+* ? tests, 19 minutes.
+```
+mvn clean install -Ptck -pl :jakarta-pages-tags-tck,:glassfish-external-tck-pages-tags
+```
+
+### REST
+
+* 2789 tests, 8 minutes.
+```
+mvn clean install -Ptck -pl :jakarta-rest-tck,:glassfish-external-tck-rest
+```
+
+### Servlet
+
+* 1694 tests, 58 minutes.
+```
+mvn clean install -Ptck -pl :jakarta-servlet-tck,:glassfish-external-tck-servlet
+```
+
+### Validation
+
+* 1045 tests, 6 minutes.
+```
+mvn clean install -Ptck -pl :glassfish-external-tck-validation
+```
+
+### WebSocket
+
+* 737 tests, 5 minutes.
+```
+mvn clean install -Ptck -pl :jakarta-websocket-tck,:glassfish-external-tck-websocket
+```
