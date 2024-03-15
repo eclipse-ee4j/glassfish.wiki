@@ -82,3 +82,25 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ConnectorITest
 ```
 mvn clean install -Ptck -pl :jakarta-expression-language-tck,:glassfish-external-tck-expression-language
 ```
+
+### Faces
+
+* 5661 tests, 165 minutes.
+```
+mvn clean install -Ptck -pl :jakarta-faces-tck,:glassfish-external-tck-faces
+```
+
+### Microprofile
+
+* 225 tests, 11 minutes
+```
+mvn clean install -amd -fae -Ptck -pl :glassfish-external-tck-microprofile
+```
+
+### Pages
+
+* 708 tests, 23 minutes.
+```
+mvn clean install -Ptck -pl :jakarta-pages-tck,:glassfish-external-tck-pages
+```
+
