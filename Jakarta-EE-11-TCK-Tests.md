@@ -26,6 +26,7 @@ mvn clean install -Ptck -pl :jakarta-activation-tck,:glassfish-external-tck-acti
 
 ### Application Client
 
+* TBD
 * 50 tests, 16 minutes.
  
 ```
@@ -34,7 +35,7 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ApplicationClientITes
 
 ### Authentication
 
-* 68 tests, 17 minutes.
+* JEE10, 107 tests (1 failing as of 2024-04-18), 10 minutes.
 
 ```
 mvn clean install -Ptck -pl :jakarta-authentication-tck,:glassfish-external-tck-authentication
@@ -42,14 +43,12 @@ mvn clean install -Ptck -pl :jakarta-authentication-tck,:glassfish-external-tck-
 
 ### Authorization
 
-Standalone variant, 34 tests, 4 minutes:
+* Standalone variant, 34 tests, 4 minutes:
+  * TODO: still JEE10, upgrade
 ```
 mvn clean install -Ptck -pl :jakarta-authorization-tck,:glassfish-external-tck-authorization
 ```
-Platform variant, 40 tests, 10 minutes:
-```
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=AuthorizationITest
-```
+* Platform variant, TODO: delete.
 
 ### CDI, Contexts and Dependency Injection
 
