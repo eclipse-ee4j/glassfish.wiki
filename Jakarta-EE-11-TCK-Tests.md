@@ -94,7 +94,7 @@ mvn clean install -Ptck -pl :jakarta-connectors-tck,:glassfish-external-tck-conn
 ### EJB, Enterprise Beans
 
 * This is a huge package, so we usually execute it per partes.
-
+* TODO: Still JEE10 Platform, waiting for a conversion.
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=EjbITest # all EJB tests in one block.
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=EjbITest#ejb # 1793 tests, 5-7 hours.
@@ -125,14 +125,9 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=EjbITest#ejb32 # 825 
 
 ### EL, Expression Language
 
-Standalone variant, 350 tests, 10 minutes.
+* TODO: Still JEE10 based, fails on missing javatest and tsharness artifacts.
 ```
 mvn clean install -Ptck -pl :jakarta-expression-language-tck,:glassfish-external-tck-expression-language
-```
-
-Platform variant, 695 tests, 33 minutes.
-```
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ExpressionLanguageITest
 ```
 
 ### Faces
