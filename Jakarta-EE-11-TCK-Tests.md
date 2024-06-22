@@ -64,7 +64,8 @@ mvn clean install -Ptck -pl :jakarta-authorization-tck,:glassfish-external-tck-a
 
 ### CDI, Contexts and Dependency Injection
 
-* 1833 tests, 18 minutes.
+* 1334 tests, 18 minutes.
+* TODO: Signature test is missing the dependency: jakarta.enterprise:cdi-tck-core-impl:sig:sigtest-jdk11:4.1.0
 ```
 mvn clean install -amd -fae -Ptck -pl :glassfish-external-tck-cdi-parent
 ```
