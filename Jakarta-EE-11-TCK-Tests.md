@@ -223,16 +223,15 @@ mvn clean install -Ptck -pl :jakarta-rest-tck,:glassfish-external-tck-rest
 
 ### Servlet
 
-Standalone variant, 1694 tests, 58 minutes.
+* Standalone variant, 1716 tests, 16 minutes.
+* Already updated to JEE11
 ```
 mvn clean install -Ptck -pl :jakarta-servlet-tck,:glassfish-external-tck-servlet
 ```
 
-Platform variant, 735 tests, 60 minutes.
-```
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ServletITest
-```
 ### SOAP Webservices
+
+* TODO: Still based on JEE10 Platform.
 
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=WebservicesITest#webservices12 # 242 tests, 96 minutes.
@@ -240,6 +239,8 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=WebservicesITest#webs
 ```
 
 ### Transactions
+
+* TODO: Still based on JEE10 Platform
 
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=TransactionsITest#jta # 141 tests, 17 minutes.
