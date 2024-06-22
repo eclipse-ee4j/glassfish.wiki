@@ -43,7 +43,7 @@ mvn clean install -Ptck -pl :jakarta-authentication-tck,:glassfish-external-tck-
 
 ### Authorization
 
-* TODO: still JEE10 based, fails to deploy anything
+* ? tests, 6 minutes
 ```
 mvn clean install -Ptck -pl :jakarta-authorization-tck,:glassfish-external-tck-authorization
 ```
