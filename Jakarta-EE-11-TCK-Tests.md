@@ -132,13 +132,14 @@ mvn clean install -Ptck -pl :jakarta-expression-language-tck,:glassfish-external
 
 ### Faces
 
-* 5661 tests, 165 minutes.
+* TODO: Still based on JEE10, fails - tries to use glassfish7 directory.
 ```
 mvn clean install -Ptck -pl :jakarta-faces-tck,:glassfish-external-tck-faces
 ```
 
 ### JDBC
 
+* TODO: Still based on JEE10 Platform.
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=JdbcITest#appClient # 1231 tests, 150 minutes.
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=JdbcITest#ejb # 1231 tests, 150 minutes.
@@ -148,6 +149,7 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=JdbcITest#servlet # 1
 
 ### JSON
 
+* TODO: Still based on JEE10 Platform.
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=JSONITest#jsonb # 18 tests, 9 minutes.
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=JSONITest#jsonp # 76 tests, 12 minutes.
@@ -155,21 +157,21 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=JSONITest#jsonp # 76 
 
 ### Mail
 
-* 112 tests, 14 minutes.
+* TODO: Still based on JEE10 Platform.
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=MailITest
 ```
 
 ### Messaging
 
-* 3510 tests, 6-9 hours.
+* TODO: Still based on JEE10 Platform.
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=MessagingITest
 ```
 
 ### Microprofile
 
-* 225 tests, 11 minutes.
+* TODO: Fails due to OSGI error.
 ```
 mvn clean install -amd -fae -Ptck -pl :glassfish-external-tck-microprofile
 ```
