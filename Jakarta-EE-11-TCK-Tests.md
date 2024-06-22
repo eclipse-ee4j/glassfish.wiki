@@ -118,7 +118,7 @@ mvn clean install -Ptck -pl :jakarta-expression-language-tck,:glassfish-external
 
 ### Faces
 
-* TODO: Still based on JEE10, fails - tries to use glassfish7 directory.
+* ? tests, need 3 hours to pass.
 ```
 mvn clean install -Ptck -pl :jakarta-faces-tck,:glassfish-external-tck-faces
 ```
