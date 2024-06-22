@@ -185,7 +185,7 @@ mvn clean install -Ptck -pl :jakarta-pages-tck,:glassfish-external-tck-pages
 
 ### Pages - Tags
 
-Standalone variant, 542 tests, 19 minutes.
+* 542 tests, 19 minutes.
 * TODO: Still JEE10 based, uses antrun, 501 passed, 31 failed.
 ```
 mvn clean install -Ptck -pl :jakarta-pages-tags-tck,:glassfish-external-tck-pages-tags
@@ -206,14 +206,19 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#stat
 
 ### REST
 
-Standalone variant, 2789 tests, 8 minutes.
+* 2789 tests, 7 minutes.
+* TODO: Still based on JEE10, fails 6 tests.
 ```
 mvn clean install -Ptck -pl :jakarta-rest-tck,:glassfish-external-tck-rest
 ```
-
-Platform variant, 138 tests, 16 minutes.
 ```
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=RestfulWebservicesITest
+[ERROR] Errors:
+[ERROR]   JAXRSClientIT.marshallTest:95 » NoClassDefFound jakarta/ws/rs/core/Link$JaxbAdapter
+[ERROR]   JAXRSClientIT.unmarshallTest:149 » NoClassDefFound jakarta/ws/rs/core/Link$JaxbAdapter
+[ERROR]   JAXRSClientIT.defaultConstructorTest:65 NoClassDefFound jakarta/ws/rs/core/Link$JaxbLink
+[ERROR]   JAXRSClientIT.uriConstructorTest:87 NoClassDefFound jakarta/ws/rs/core/Link$JaxbLink
+[ERROR]   JAXRSClientIT.uriParamsConstructorTest:115 NoClassDefFound jakarta/ws/rs/core/Link$JaxbLink
+[ERROR]   JAXRSSigTestIT.signatureTest:412 Fault JAXRSSigTestIT.signatureTest() failed!, diffs found
 ```
 
 ### Servlet
