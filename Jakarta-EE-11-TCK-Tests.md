@@ -72,7 +72,8 @@ mvn clean install -amd -fae -Ptck -pl :glassfish-external-tck-cdi-parent
 
 ### Concurrency
 
-* 196 tests, 3 minutes.
+* 295 tests, 12 minutes.
+* Upgrade done.
 ```
 mvn clean install -Ptck -pl :glassfish-external-tck-concurrency
 ```
