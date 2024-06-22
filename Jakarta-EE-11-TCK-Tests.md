@@ -249,30 +249,15 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=TransactionsITest#xa 
 
 ### Validation
 
-* 1045 tests, 6 minutes.
+* 1045 tests, 8 minutes.
+* TODO: Still based on JEE10.
 ```
 mvn clean install -Ptck -pl :glassfish-external-tck-validation
 ```
 
 ### WebSocket
 
-Standalone variant, 737 tests, 5 minutes.
+* TODO: Still uses glassfish7 directory, unable to deploy.
 ```
 mvn clean install -Ptck -pl :jakarta-websocket-tck,:glassfish-external-tck-websocket
-```
-
-Platform variant, 748 tests, 80 minutes.
-```
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=WebsocketITest
-```
-
-### Other and Remaining
-
-* The IntegrationITest joins three not too large blocks to one. Even this way every block can be executed individually.
-* These three parts are Integration, Samples and Signature test.
-* 34 tests, 8 minutes.
-```
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=IntegrationITest#integration # 18 tests, 7 minutes.
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=IntegrationITest#samples # 12 tests, 7 minutes.
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=IntegrationITest#signaturetest # 4 tests, 10 minutes.
 ```
