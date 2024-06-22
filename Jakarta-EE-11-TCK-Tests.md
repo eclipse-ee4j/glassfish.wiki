@@ -178,29 +178,22 @@ mvn clean install -amd -fae -Ptck -pl :glassfish-external-tck-microprofile
 
 ### Pages
 
-Standalone variant, 708 tests, 23 minutes.
+* TODO: Still JEE10 based, fails on missing javatest artifact.
 ```
 mvn clean install -Ptck -pl :jakarta-pages-tck,:glassfish-external-tck-pages
 ```
 
-Platform variant, 735 tests, 63 minutes.
-```
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ServerPagesITest
-```
-
 ### Pages - Tags
 
-Standalone variant, ? tests, 19 minutes.
+Standalone variant, 542 tests, 19 minutes.
+* TODO: Still JEE10 based, uses antrun, 501 passed, 31 failed.
 ```
 mvn clean install -Ptck -pl :jakarta-pages-tags-tck,:glassfish-external-tck-pages-tags
 ```
 
-Platform variant, 541 tests, 50 minutes.
-```
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=StandardTagLibraryITest
-```
-
 ### Persistence
+
+* TODO: Still based on JEE10 Platform.
 
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#appManaged # 1749 tests, 5-6 hours.
