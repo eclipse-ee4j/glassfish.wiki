@@ -35,24 +35,10 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ApplicationClientITes
 
 ### Authentication
 
-* TODO: Still JEE10 based, 
-* 107 tests (1 failing as of 2024-06-21), 10 minutes.
+* 162 tests, 9 minutes.
 
 ```
 mvn clean install -Ptck -pl :jakarta-authentication-tck,:glassfish-external-tck-authentication
-```
-```
-[INFO]      [exec] [javatest.batch] Some signatures failed.
-[INFO]      [exec] [javatest.batch]     Failed packages listed below: 
-[INFO]      [exec] [javatest.batch]             jakarta.security.auth.message.config(static mode)
-[INFO]      [exec] [javatest.batch]             jakarta.security.auth.message.config(reflection mode)
-[INFO]      [exec] [javatest.batch]     Passed packages listed below: 
-[INFO]      [exec] [javatest.batch]             jakarta.security.auth.message(static mode)
-[INFO]      [exec] [javatest.batch]             jakarta.security.auth.message(reflection mode)
-[INFO]      [exec] [javatest.batch]             jakarta.security.auth.message.callback(static mode)
-[INFO]      [exec] [javatest.batch]             jakarta.security.auth.message.callback(reflection mode)
-[INFO]      [exec] [javatest.batch]             jakarta.security.auth.message.module(static mode)
-[INFO]      [exec] [javatest.batch]             jakarta.security.auth.message.module(reflection mode)
 ```
 
 ### Authorization
