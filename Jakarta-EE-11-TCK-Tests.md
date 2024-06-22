@@ -18,6 +18,7 @@ In 2024 the TCK team made a huge progress with the [refactoring](https://github.
 
 ### Activation
 
+* TODO: antrun, still JEE10 based, however succeeds.
 * 93 tests, 1 minute.
 
 ```
@@ -26,8 +27,7 @@ mvn clean install -Ptck -pl :jakarta-activation-tck,:glassfish-external-tck-acti
 
 ### Application Client
 
-* TBD
-* 50 tests, 16 minutes.
+* TODO: Still JEE10 Platform based, fails to start the server.
  
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ApplicationClientITest
@@ -35,7 +35,8 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ApplicationClientITes
 
 ### Authentication
 
-* Still JEE10 based, 107 tests (1 failing as of 2024-06-21), 10 minutes.
+* TODO: Still JEE10 based, 
+* 107 tests (1 failing as of 2024-06-21), 10 minutes.
 
 ```
 mvn clean install -Ptck -pl :jakarta-authentication-tck,:glassfish-external-tck-authentication
@@ -54,15 +55,12 @@ mvn clean install -Ptck -pl :jakarta-authentication-tck,:glassfish-external-tck-
 [INFO]      [exec] [javatest.batch]             jakarta.security.auth.message.module(reflection mode)
 ```
 
-
 ### Authorization
 
-* Standalone variant, 34 tests, 4 minutes:
-  * TODO: still JEE10, upgrade
+* TODO: still JEE10 based, fails to deploy anything
 ```
 mvn clean install -Ptck -pl :jakarta-authorization-tck,:glassfish-external-tck-authorization
 ```
-* Platform variant, TODO: delete.
 
 ### CDI, Contexts and Dependency Injection
 
