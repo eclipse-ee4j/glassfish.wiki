@@ -80,14 +80,15 @@ mvn clean install -Ptck -pl :glassfish-external-tck-concurrency
 
 ### Connectors
 
-Standalone variant, 133 tests, 7 minutes:
+* 133 tests, 7 minutes:
+* TODO: Still JEE10 based, 130 passed, 3 failures.
 ```
 mvn clean install -Ptck -pl :jakarta-connectors-tck,:glassfish-external-tck-connectors
 ```
-Platform variant, 477 tests, 33 minutes.
-
 ```
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ConnectorITest
+[INFO]      [exec] [javatest.batch] FAILED........com/sun/ts/tests/connector/permissiondd/Client.java#testValidateCustomPerm_from_connectorservlet
+[INFO]      [exec] [javatest.batch] FAILED........com/sun/ts/tests/connector/permissiondd/Client.java#testValidateLocalGrantForCustomPerm_from_connectorservlet
+[INFO]      [exec] [javatest.batch] FAILED........com/sun/ts/tests/connector/permissiondd/Client.java#testValidateLocalPermsInvalidName_from_connectorservlet
 ```
 
 ### EJB, Enterprise Beans
