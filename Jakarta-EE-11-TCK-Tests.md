@@ -169,9 +169,9 @@ mvn clean install -amd -fae -Ptck -pl :glassfish-external-tck-microprofile
 
 ### Pages
 
-* TODO: Still JEE10 based, fails on missing javatest artifact.
+* 682 tests, 6 minutes
 ```
-mvn clean install -Ptck -pl :jakarta-pages-tck,:glassfish-external-tck-pages
+mvn clean install -Ptck -pl :javatest,:jakarta-pages-tck,:glassfish-external-tck-pages
 ```
 
 ### Pages - Tags
