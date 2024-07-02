@@ -139,6 +139,11 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=JdbcITest#servlet # 1
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=JSONITest#jsonb # 18 tests, 9 minutes.
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=JSONITest#jsonp # 76 tests, 12 minutes.
+mvn clean install -Ptck -pl :glassfish-external-tck-jsonp # 179 tests, 40 seconds.
+```
+The third line crashes with:
+```
+ClassSelector [className = 'ee.jakarta.tck.jsonp.api.jsonobjecttests.ClientTests', classLoader = null] resolution failed: jakarta/json/JsonValue: jakarta.json.JsonValue
 ```
 
 ### Mail
