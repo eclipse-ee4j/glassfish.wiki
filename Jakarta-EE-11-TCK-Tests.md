@@ -196,19 +196,9 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#stat
 
 ### REST
 
-* 2789 tests, 7 minutes.
-* TODO: Still based on JEE10, fails 6 tests.
+* 2796 tests, 7 minutes.
 ```
 mvn clean install -Ptck -pl :jakarta-rest-tck,:glassfish-external-tck-rest
-```
-```
-[ERROR] Errors:
-[ERROR]   JAXRSClientIT.marshallTest:95 » NoClassDefFound jakarta/ws/rs/core/Link$JaxbAdapter
-[ERROR]   JAXRSClientIT.unmarshallTest:149 » NoClassDefFound jakarta/ws/rs/core/Link$JaxbAdapter
-[ERROR]   JAXRSClientIT.defaultConstructorTest:65 NoClassDefFound jakarta/ws/rs/core/Link$JaxbLink
-[ERROR]   JAXRSClientIT.uriConstructorTest:87 NoClassDefFound jakarta/ws/rs/core/Link$JaxbLink
-[ERROR]   JAXRSClientIT.uriParamsConstructorTest:115 NoClassDefFound jakarta/ws/rs/core/Link$JaxbLink
-[ERROR]   JAXRSSigTestIT.signatureTest:412 Fault JAXRSSigTestIT.signatureTest() failed!, diffs found
 ```
 
 ### Servlet
