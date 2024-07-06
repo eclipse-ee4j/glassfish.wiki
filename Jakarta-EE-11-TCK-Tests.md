@@ -237,7 +237,7 @@ mvn clean install -Ptck -pl :glassfish-external-tck-validation
 
 ### WebSocket
 
-* TODO: Still uses glassfish7 directory, unable to deploy.
+* 737 tests, 4 minutes.
 ```
 mvn clean install -Ptck -pl :jakarta-websocket-tck,:glassfish-external-tck-websocket
 ```
