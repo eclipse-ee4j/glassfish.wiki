@@ -110,8 +110,10 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=EjbITest#ejb32 # 825 
 
 ### EL, Expression Language
 
-* TODO: Still JEE10 based, fails on missing javatest and tsharness artifacts.
+* 350 tests, 9 minutes
+* 12 tests failing as of 349ef21061ca12508283ceaca05448a7f03d4c54
 ```
+
 mvn clean install -Ptck -pl :jakarta-expression-language-tck,:glassfish-external-tck-expression-language
 ```
 
