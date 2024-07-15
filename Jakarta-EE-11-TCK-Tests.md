@@ -229,8 +229,7 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=TransactionsITest#xa 
 
 ### Validation
 
-* 1045 tests, 8 minutes.
-* TODO: Still based on JEE10.
+* 1045 tests, 7 minutes.
 ```
 mvn clean install -Ptck -pl :glassfish-external-tck-validation
 ```
