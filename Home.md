@@ -9,7 +9,7 @@ This wiki is for information related mostly to the development of Eclipse GlassF
   * [Maven Central](https://repo1.maven.org/maven2/org/glassfish/main/distributions/glassfish/)
   * [Jakarta Staging](https://jakarta.oss.sonatype.org/content/repositories/staging/org/glassfish/main/distributions/glassfish/)
 * Read [Eclipse GlassFish Documentation](https://glassfish.org/documentation.html)
-* Use GlassFish for testing with [TestContainers](https://github.com/eclipse-ee4j/glassfish.docker/wiki/Examples#testcontainers)
+* Use [Eclipse GlassFish Docker Container](https://github.com/eclipse-ee4j/glassfish.docker/wiki)
 * Browse Eclipse GlassFish own tests
   * They don't use the docker image, however these tests use similar principles.
   * These tests use `glassfish-itest-tools` instead of docker.
