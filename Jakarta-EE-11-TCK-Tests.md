@@ -1,6 +1,10 @@
 # Introduction
 
-WARNING: This file is actually updated until I remove this message.
+WARNING: This file is actually updated until I remove this message. 
+
+Watch these links: 
+* https://github.com/jakartaee/platform-tck/issues/1434
+* ...?
 
 All TCK tests can be executed directly from the GlassFish git repository (_IN PROGRESS, MANY WILL FAIL_).
 Prerequisities are:
