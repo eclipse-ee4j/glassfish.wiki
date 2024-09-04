@@ -3,7 +3,8 @@
 WARNING: This file is actually updated until I remove this message. 
 
 Watch these links: 
-* https://github.com/jakartaee/platform-tck/issues/1434
+* TCK 11 Project: https://github.com/orgs/jakartaee/projects/12/views/2
+* GlassFish TCK Runners repo issue: https://github.com/jakartaee/platform-tck/issues/1434
 * ...?
 
 All TCK tests can be executed directly from the GlassFish git repository (_IN PROGRESS, MANY WILL FAIL_).
