@@ -294,11 +294,56 @@ Number of Tests with Errors =
 
 ```
 
-  [Jakarta JSON Processing 2.1.1 TCK](https://download.eclipse.org/jakartaee/jsonp/2.1/jakarta-jsonp-tck-2.1.1.zip), 
-  SHA-256: `949f203de84deffa8c7892b555918e42f1dd220ccb7b6800741ea58af62737c1`<br/>
+Job name: jakarta-jdbc-tck-glassfish
 
-  [Jakarta JSON Binding 3.0 TCK](https://download.eclipse.org/jakartaee/jsonb/3.0/jakarta-jsonb-tck-3.0.0.zip),
+```
+********************************************************************************
+Completed running 2462 tests.
+Number of Tests Failed      = 0
+Number of Tests with Errors = 0
+********************************************************************************
+```
+
+Job name: jakarta-jsonb-extra-tck-glassfish
+
+```
+********************************************************************************
+Completed running 10 tests.
+Number of Tests Failed      = 0
+Number of Tests with Errors = 0
+********************************************************************************
+```
+
+Jakarta JSON Binding 3.0 TCK
+
+  [Jakarta JSON Binding 3.0.0 TCK](https://download.eclipse.org/jakartaee/jsonb/3.0/jakarta-jsonb-tck-3.0.0.zip),
   SHA-256: `954fd9a3a67059ddeabe5f51462a6a3b542c94fc798094dd8c312a6a28ef2d0b` <br/>
+
+```
+Tests run: 295, Failures: 0, Errors: 0, Skipped: 5
+```
+
+Job name: jakarta-jsonp-extra-tck-glassfish
+
+```
+********************************************************************************
+Completed running 38 tests.
+Number of Tests Failed      = 0
+Number of Tests with Errors = 0
+********************************************************************************
+```
+
+Jakarta JSON Processing 2.1 TCK
+
+ [Jakarta JSON Processing 2.1.1 TCK](https://download.eclipse.org/jakartaee/jsonp/2.1/jakarta-jsonp-tck-2.1.1.zip), 
+  SHA-256: `949f203de84deffa8c7892b555918e42f1dd220ccb7b6800741ea58af62737c1`<br/>
+```
+Regular
+Tests run: 179, Failures: 0, Errors: 0, Skipped: 0
+
+Plugability
+Tests run: 18, Failures: 0, Errors: 0, Skipped: 0
+```
 
 [Jakarta Pages 4.0.0 TCK](https://download.eclipse.org/jakartaee/pages/4.0/jakarta-pages-tck-4.0.0.zip),
   SHA-256: `5446aa866601a7c4c425f74054590cfc7f4fc05592a572d399ecc8694e265489` <br/>
