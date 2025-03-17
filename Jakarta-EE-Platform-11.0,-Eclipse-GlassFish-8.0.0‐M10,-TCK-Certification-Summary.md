@@ -143,6 +143,18 @@ Jakarta Data 1.0
 Tests run: 99, Failures: 0, Errors: 0, Skipped: 0
 ```
 
+
+Jakarta Dependency Injection 2.0
+
+  - [Jakarta Dependency Injection 2.0.2 TCK](https://download.eclipse.org/jakartaee/dependency-injection/2.0/jakarta.inject-tck-2.0.2-bin.zip), 
+  SHA-256: `23bce4317ca061c3de648566cdf65c74b57e1264d6891f366567955d6b834972` <br/>
+
+```
+Tests run: 50, Failures: 0, Errors: 0, Skipped: 0
+```
+
+
+
 Job name: jakarta-ejb-30-lite-appexception-tck-glassfish
 
 ```
@@ -191,11 +203,66 @@ Job name: jakarta-ejb-32-lite-timer-basic-tck-glassfish
 Tests run: 40, Failures: 0, Errors: 0, Skipped: 0
 ```
 
-  [Jakarta Debugging Support for Other Languages 2.0 TCK](https://download.eclipse.org/jakartaee/debugging/2.0/jakarta-debugging-tck-2.0.0.zip),
+Job name: jakarta-ejb-32-lite-timer-interceptor-tck-glassfish
+
+```
+Tests run: 28, Failures: 0, Errors: 0, Skipped: 0
+```
+
+Job name: jakarta-ejb-32-lite-timer-schedule-auto-tck-glassfish
+
+```
+Tests run: 36, Failures: 0, Errors: 0, Skipped: 0
+```
+
+Job name: jakarta-ejb-32-lite-timer-schedule-descriptor-expression-lifecycle-tck-glassfish
+
+```
+Tests run: 184, Failures: 0, Errors: 0, Skipped: 0
+```
+
+Job name: jakarta-ejb-32-lite-timer-schedule-tx-tck-glassfish
+
+```
+Tests run: 52, Failures: 0, Errors: 0, Skipped: 0
+```
+
+Job name: jakarta-ejb-32-lite-timer-schedule-txnonpersistent-tck-glassfish
+
+```
+Tests run: 52, Failures: 0, Errors: 0, Skipped: 0
+```
+
+Job name: jakarta-ejb-32-lite-timer-schedule-tz-service-timerconfig-tck-glassfish
+
+```
+Tests run: 64, Failures: 0, Errors: 0, Skipped: 0
+```
+
+Job name: jakarta-expression-language-platform-tck-glassfish
+
+```
+********************************************************************************
+Completed running 717 tests.
+Number of Tests Failed      = 0
+Number of Tests with Errors = 0
+********************************************************************************
+```
+
+
+Jakarta Debugging Support for Other Languages 2.0 TCK
+
+ - [Jakarta Debugging Support for Other Languages 2.0 TCK](https://download.eclipse.org/jakartaee/debugging/2.0/jakarta-debugging-tck-2.0.0.zip),
   SHA-256: `71999815418799837dc6f3d0dc40c3dcc4144cd90c7cdfd06aa69270483d78bc` <br/>
 
-  [Jakarta Dependency Injection 2.0.2 TCK](https://download.eclipse.org/jakartaee/dependency-injection/2.0/jakarta.inject-tck-2.0.2-bin.zip), 
-  SHA-256: `23bce4317ca061c3de648566cdf65c74b57e1264d6891f366567955d6b834972` <br/>
+```
+[INFO] TCK: Install Jakarta pages-debugging-other TCK ..... SUCCESS [  5.420 s]
+[INFO] TCK: Run Jakarta pages-debugging-other TCK ......... SUCCESS [ 40.145 s]
+[INFO] TCK: Jakarta pages-debugging-other TCK parent ...... SUCCESS [  0.002 s]
+[INFO] ------------------------------------------------------------------------
+```
+
+
 
   [Jakarta Faces 4.1.1 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/faces/4.1/jakarta-faces-tck-4.1.1.zip), 
   SHA-256: `e2024aabb0c784d23c076165a4f16e03892cc68c06f67517eec5ba66b9fb17f0`<br/>
