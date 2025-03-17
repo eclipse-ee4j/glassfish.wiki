@@ -123,8 +123,14 @@ Total tests run: 1334, Passes: 1334, Failures: 0, Skips: 0
 
 ```
 
-[Jakarta Concurrency 3.1.1 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/concurrency/3.1/concurrency-tck-3.1.1.zip),
+Jakarta Concurrency 3.1
+
+- [Jakarta Concurrency 3.1.1 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/concurrency/3.1/concurrency-tck-3.1.1.zip),
   SHA-256: `b064e189e23d755bb0eff14cc3908413776608894353254e599f0724988671fd` <br/>
+
+```
+Tests run: 197, Failures: 0, Errors: 0, Skipped: 14
+```
 
  [Jakarta Data 1.0.1 TCK](https://download.eclipse.org/jakartaee/data/1.0/data-tck-1.0.1.zip),
   SHA-256: `02dda1984b67f57bf6996942bea6b1234476e7d1a14bd5770f54f1264decaf35` <br/>
