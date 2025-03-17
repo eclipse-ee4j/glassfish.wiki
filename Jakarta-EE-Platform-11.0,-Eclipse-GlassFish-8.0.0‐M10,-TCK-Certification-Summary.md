@@ -367,11 +367,53 @@ Number of Tests with Errors = 0
 ********************************************************************************
 ```
 
+Job name: jakarta-persistence-platform-tck-glassfish
+```
+********************************************************************************
+Completed running 3820 tests.
+Number of Tests Failed      = 0
+Number of Tests with Errors = 0
+********************************************************************************
+```
+
+Job name: jakarta-rest-extra-tck-glassfish
+
+```
+********************************************************************************
+Completed running 129 tests.
+Number of Tests Failed      = 0
+Number of Tests with Errors = 0
+********************************************************************************
+```
+
+Jakarta REST 3.1 TCK
+
   [Jakarta REST 3.1.0 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/restful-ws/4.0/jakarta-restful-ws-tck-4.0.1.zip), 
   SHA-256: `b6290c1b5b3d2fdd9cc700a999243492a7e27b94a9b6af1974ff4dc5bfbf98f2` <br/>
+```
+********************************************************************************
+Completed running 2796 tests.
+Number of Tests Failed      = 0
+Number of Tests with Errors = 0
+Number of Tests with Skipped = 128
+********************************************************************************
+```
 
   [Jakarta Security 4.0.0 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/security/4.0/jakarta-security-tck-4.0.0.zip), 
   SHA-256: `e21a3d8251bf954c99a3f9a5f71911696509a1ed40c23673760785a3b88e4172`<br/>
+```
+New
+Tests	Errors	Failures	
+133	0	0	
+
+Old
+[INFO]      [exec] [javatest.batch] ********************************************************************************
+[INFO]      [exec] [javatest.batch] Completed running 83 tests.
+[INFO]      [exec] [javatest.batch] Number of Tests Passed      = 83
+[INFO]      [exec] [javatest.batch] Number of Tests Failed      = 0
+[INFO]      [exec] [javatest.batch] Number of Tests with Errors = 0
+[INFO]      [exec] [javatest.batch] ********************************************************************************
+```
 
 [Jakarta Servlet 6.0.1 TCK](https://download.eclipse.org/jakartaee/servlet/6.1/jakarta-servlet-tck-6.1.1.zip),
   SHA-256: `ed876365cda298efa7f9005dff4e2e47a25db6db4734b17d74d404041a5da6da` <br/>
