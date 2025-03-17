@@ -6,7 +6,7 @@ As required by the
 [Eclipse Foundation Technology Compatibility Kit License](https://www.eclipse.org/legal/tck.php),
 following is a summary of the TCK results for releases of Jakarta EE Platform 11.0, certification summary.
 
-# Jakarta EE Platform 10.0, Eclipse GlassFish 7.0.0-M8, TCK Certification Summary
+# Jakarta EE Platform 11.0, Eclipse GlassFish 8.0.0-M10, TCK Certification Summary
 
 - [X] Organization Name ("Organization") and, if applicable, URL:
   [Eclipse Foundation](https://eclipse.org) <br/><br/>
