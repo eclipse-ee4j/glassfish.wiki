@@ -38,38 +38,8 @@ following is a summary of the TCK results for releases of Jakarta EE Platform 11
   - [Jakarta Dependency Injection 2.0.2 TCK](https://download.eclipse.org/jakartaee/dependency-injection/2.0/jakarta.inject-tck-2.0.2-bin.zip), 
   SHA-256: `23bce4317ca061c3de648566cdf65c74b57e1264d6891f366567955d6b834972` <br/>
 
-Jakarta Faces 4.1
-
   - [Jakarta Faces 4.1.1 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/faces/4.1/jakarta-faces-tck-4.1.1.zip), 
   SHA-256: `e2024aabb0c784d23c076165a4f16e03892cc68c06f67517eec5ba66b9fb17f0`<br/>
-
-```
-jakarta-faces-component-html-old-tck-glassfish
-[INFO]      [exec] [javatest.batch] Number of Tests Passed      = 2449
-[INFO]      [exec] [javatest.batch] Number of Tests Failed      = 0
-[INFO]      [exec] [javatest.batch] Number of Tests with Errors = 0
-
-jakarta-faces-component-non-html-old-tck-glassfish
-[INFO]      [exec] [javatest.batch] Number of Tests Passed      = 1912
-[INFO]      [exec] [javatest.batch] Number of Tests Failed      = 0
-[INFO]      [exec] [javatest.batch] Number of Tests with Errors = 0
-
-jakarta-faces-non-component-old-tck-glassfish
-[INFO]      [exec] [javatest.batch] Number of Tests Passed      = 1030
-[INFO]      [exec] [javatest.batch] Number of Tests Failed      = 0
-[INFO]      [exec] [javatest.batch] Number of Tests with Errors = 0
-
-jakarta-faces-new-tck-glassfish
-********************************************************************************
-Completed running 141 tests.
-Number of Tests Failed      = 
-Number of Tests with Errors = 
-********************************************************************************
-
-
-
-
-```
 
   - [Jakarta JSON Processing 2.1.1 TCK](https://download.eclipse.org/jakartaee/jsonp/2.1/jakarta-jsonp-tck-2.1.1.zip), 
   SHA-256: `949f203de84deffa8c7892b555918e42f1dd220ccb7b6800741ea58af62737c1`<br/>
@@ -294,8 +264,35 @@ Jakarta Debugging Support for Other Languages 2.0 TCK
 
 
 
-  [Jakarta Faces 4.1.1 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/faces/4.1/jakarta-faces-tck-4.1.1.zip), 
+ Jakarta Faces 4.1
+
+  - [Jakarta Faces 4.1.1 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/faces/4.1/jakarta-faces-tck-4.1.1.zip), 
   SHA-256: `e2024aabb0c784d23c076165a4f16e03892cc68c06f67517eec5ba66b9fb17f0`<br/>
+
+```
+jakarta-faces-component-html-old-tck-glassfish
+[INFO]      [exec] [javatest.batch] Number of Tests Passed      = 2449
+[INFO]      [exec] [javatest.batch] Number of Tests Failed      = 0
+[INFO]      [exec] [javatest.batch] Number of Tests with Errors = 0
+
+jakarta-faces-component-non-html-old-tck-glassfish
+[INFO]      [exec] [javatest.batch] Number of Tests Passed      = 1912
+[INFO]      [exec] [javatest.batch] Number of Tests Failed      = 0
+[INFO]      [exec] [javatest.batch] Number of Tests with Errors = 0
+
+jakarta-faces-non-component-old-tck-glassfish
+[INFO]      [exec] [javatest.batch] Number of Tests Passed      = 1030
+[INFO]      [exec] [javatest.batch] Number of Tests Failed      = 0
+[INFO]      [exec] [javatest.batch] Number of Tests with Errors = 0
+
+jakarta-faces-new-tck-glassfish
+********************************************************************************
+Completed running 141 tests.
+Number of Tests Failed      = 
+Number of Tests with Errors = 
+********************************************************************************
+
+```
 
   [Jakarta JSON Processing 2.1.1 TCK](https://download.eclipse.org/jakartaee/jsonp/2.1/jakarta-jsonp-tck-2.1.1.zip), 
   SHA-256: `949f203de84deffa8c7892b555918e42f1dd220ccb7b6800741ea58af62737c1`<br/>
