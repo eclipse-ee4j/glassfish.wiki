@@ -127,7 +127,7 @@ Total tests run: 1334, Passes: 1334, Failures: 0, Skips: 0
 
 Jakarta Concurrency 3.1
 
-- [Jakarta Concurrency 3.1.1 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/concurrency/3.1/concurrency-tck-3.1.1.zip),
+  - [Jakarta Concurrency 3.1.1 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/concurrency/3.1/concurrency-tck-3.1.1.zip),
   SHA-256: `b064e189e23d755bb0eff14cc3908413776608894353254e599f0724988671fd` <br/>
 
 ```
@@ -316,7 +316,7 @@ Number of Tests with Errors = 0
 
 Jakarta JSON Binding 3.0 TCK
 
-  [Jakarta JSON Binding 3.0.0 TCK](https://download.eclipse.org/jakartaee/jsonb/3.0/jakarta-jsonb-tck-3.0.0.zip),
+  - [Jakarta JSON Binding 3.0.0 TCK](https://download.eclipse.org/jakartaee/jsonb/3.0/jakarta-jsonb-tck-3.0.0.zip),
   SHA-256: `954fd9a3a67059ddeabe5f51462a6a3b542c94fc798094dd8c312a6a28ef2d0b` <br/>
 
 ```
@@ -335,7 +335,7 @@ Number of Tests with Errors = 0
 
 Jakarta JSON Processing 2.1 TCK
 
- [Jakarta JSON Processing 2.1.1 TCK](https://download.eclipse.org/jakartaee/jsonp/2.1/jakarta-jsonp-tck-2.1.1.zip), 
+  - [Jakarta JSON Processing 2.1.1 TCK](https://download.eclipse.org/jakartaee/jsonp/2.1/jakarta-jsonp-tck-2.1.1.zip), 
   SHA-256: `949f203de84deffa8c7892b555918e42f1dd220ccb7b6800741ea58af62737c1`<br/>
 ```
 Regular
@@ -355,7 +355,7 @@ Number of Tests with Errors = 0
 ```
 
 Jakarta Pages 4.0 TCK
-- [Jakarta Pages 4.0.0 TCK](https://download.eclipse.org/jakartaee/pages/4.0/jakarta-pages-tck-4.0.0.zip),
+  - [Jakarta Pages 4.0.0 TCK](https://download.eclipse.org/jakartaee/pages/4.0/jakarta-pages-tck-4.0.0.zip),
   SHA-256: `5446aa866601a7c4c425f74054590cfc7f4fc05592a572d399ecc8694e265489` <br/>
 
 ```
@@ -416,7 +416,7 @@ Old
 
 Jakarta Servlet 6.0
 
- - [Jakarta Servlet 6.0.1 TCK](https://download.eclipse.org/jakartaee/servlet/6.1/jakarta-servlet-tck-6.1.1.zip),
+  - [Jakarta Servlet 6.0.1 TCK](https://download.eclipse.org/jakartaee/servlet/6.1/jakarta-servlet-tck-6.1.1.zip),
   SHA-256: `ed876365cda298efa7f9005dff4e2e47a25db6db4734b17d74d404041a5da6da` <br/>
 ```
 Tests run: 1716, Failures: 0, Errors: 0, Skipped: 7
@@ -457,7 +457,25 @@ Number of Tests Failed = 0
 ********************************************************************************
 ```
 
-[Jakarta WebSocket 2.2.0 TCK](https://download.eclipse.org/jakartaee/websocket/2.2/jakarta-websocket-tck-2.2.0.zip),
+Job name: jakarta-websocket-extra-tck-glassfish
+```
+********************************************************************************
+Completed running 12 tests.
+Number of Tests Failed      = 0
+Number of Tests with Errors = 0
+********************************************************************************
+```
+
+Jakarta WebSocket 2.2
+
+  - [Jakarta WebSocket 2.2.0 TCK](https://download.eclipse.org/jakartaee/websocket/2.2/jakarta-websocket-tck-2.2.0.zip),
   SHA-256: `ff50825305bd1318a4e6bdfab21b829cfd8cf89fab8a970f007b52636d3f2629` <br/>
+```
+********************************************************************************
+Completed running 737 tests.
+Number of Tests Failed      = 0
+Number of Tests with Errors = 0
+********************************************************************************
+```
 
 
