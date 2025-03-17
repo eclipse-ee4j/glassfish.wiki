@@ -355,7 +355,6 @@ Number of Tests with Errors = 0
 ```
 
 Jakarta Pages 4.0 TCK
-
 - [Jakarta Pages 4.0.0 TCK](https://download.eclipse.org/jakartaee/pages/4.0/jakarta-pages-tck-4.0.0.zip),
   SHA-256: `5446aa866601a7c4c425f74054590cfc7f4fc05592a572d399ecc8694e265489` <br/>
 
@@ -387,8 +386,7 @@ Number of Tests with Errors = 0
 ```
 
 Jakarta REST 3.1 TCK
-
-  [Jakarta REST 3.1.0 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/restful-ws/4.0/jakarta-restful-ws-tck-4.0.1.zip), 
+  - [Jakarta REST 3.1.0 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/restful-ws/4.0/jakarta-restful-ws-tck-4.0.1.zip), 
   SHA-256: `b6290c1b5b3d2fdd9cc700a999243492a7e27b94a9b6af1974ff4dc5bfbf98f2` <br/>
 ```
 ********************************************************************************
@@ -399,7 +397,8 @@ Number of Tests with Skipped = 128
 ********************************************************************************
 ```
 
-  [Jakarta Security 4.0.0 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/security/4.0/jakarta-security-tck-4.0.0.zip), 
+Jakarta Security 4.0
+  - [Jakarta Security 4.0.0 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/security/4.0/jakarta-security-tck-4.0.0.zip), 
   SHA-256: `e21a3d8251bf954c99a3f9a5f71911696509a1ed40c23673760785a3b88e4172`<br/>
 ```
 New
