@@ -102,11 +102,26 @@ Number of Tests with Errors = 0
 Job name: jakarta-cdi-extra-tck-glassfish
 
 ```
-
+===============================================
+CDI TCK
+Total tests run: 1769, Passes: 1769, Failures: 0, Skips: 0
+===============================================
 ```
 
   [Jakarta Contexts and Dependency Injection 4.1.0 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/cdi/4.1/cdi-tck-4.1.0-dist.zip), 
   SHA-256: `446029ee1ce694d2a9ae8893d16be7afd7e1c0ed8705064b7095af174cf97ea0` <br/>
+
+```
+model
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+
+regular
+===============================================
+CDI TCK
+Total tests run: 1334, Passes: 1334, Failures: 0, Skips: 0
+===============================================
+
+```
 
 [Jakarta Concurrency 3.1.1 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/concurrency/3.1/concurrency-tck-3.1.1.zip),
   SHA-256: `b064e189e23d755bb0eff14cc3908413776608894353254e599f0724988671fd` <br/>
