@@ -108,7 +108,9 @@ Total tests run: 1769, Passes: 1769, Failures: 0, Skips: 0
 ===============================================
 ```
 
-  [Jakarta Contexts and Dependency Injection 4.1.0 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/cdi/4.1/cdi-tck-4.1.0-dist.zip), 
+Jakarta Contexts and Dependency Injection 4.1
+
+ - [Jakarta Contexts and Dependency Injection 4.1.0 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/cdi/4.1/cdi-tck-4.1.0-dist.zip), 
   SHA-256: `446029ee1ce694d2a9ae8893d16be7afd7e1c0ed8705064b7095af174cf97ea0` <br/>
 
 ```
@@ -132,8 +134,62 @@ Jakarta Concurrency 3.1
 Tests run: 197, Failures: 0, Errors: 0, Skipped: 14
 ```
 
- [Jakarta Data 1.0.1 TCK](https://download.eclipse.org/jakartaee/data/1.0/data-tck-1.0.1.zip),
+Jakarta Data 1.0
+
+ - [Jakarta Data 1.0.1 TCK](https://download.eclipse.org/jakartaee/data/1.0/data-tck-1.0.1.zip),
   SHA-256: `02dda1984b67f57bf6996942bea6b1234476e7d1a14bd5770f54f1264decaf35` <br/>
+
+```
+Tests run: 99, Failures: 0, Errors: 0, Skipped: 0
+```
+
+Job name: jakarta-ejb-30-lite-appexception-tck-glassfish
+
+```
+Tests run: 292, Failures: 0, Errors: 0, Skipped: 0
+```
+
+Job name: jakarta-ejb-30-lite-env-tck-glassfish
+
+```
+Tests run: 24, Failures: 0, Errors: 0, Skipped: 0
+```
+
+Job name: jakarta-ejb-30-lite-rest-tck-glassfish
+
+```
+Tests run: 1177, Failures: 0, Errors: 0, Skipped: 0
+```
+
+Job name: jakarta-ejb-30-lite-singleton-tck-glassfish
+
+```
+ Tests run: 166, Failures: 0, Errors: 0, Skipped: 0
+```
+
+Job name: jakarta-ejb-30-lite-stateful-concurrency-tck-glassfish
+
+```
+Tests run: 61, Failures: 0, Errors: 0, Skipped: 0
+```
+
+Job name: jakarta-ejb-30-timeout3-tck-glassfish
+
+```
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0
+```
+
+Job name: jakarta-ejb-30-timeout4-tck-glassfish
+
+```
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0
+```
+
+Job name: jakarta-ejb-32-lite-timer-basic-tck-glassfish
+
+```
+Tests run: 40, Failures: 0, Errors: 0, Skipped: 0
+```
 
   [Jakarta Debugging Support for Other Languages 2.0 TCK](https://download.eclipse.org/jakartaee/debugging/2.0/jakarta-debugging-tck-2.0.0.zip),
   SHA-256: `71999815418799837dc6f3d0dc40c3dcc4144cd90c7cdfd06aa69270483d78bc` <br/>
