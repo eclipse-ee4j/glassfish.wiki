@@ -86,8 +86,9 @@ following is a summary of the TCK results for releases of Jakarta EE Platform 11
 
 Test results:
 
+Jakarta Authentication 3.1
 
- [Jakarta Authentication 3.1.1 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/authentication/3.1/jakarta-authentication-tck-3.1.1.zip), 
+ - [Jakarta Authentication 3.1.1 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/authentication/3.1/jakarta-authentication-tck-3.1.1.zip), 
   SHA-256: `54647e8d648899383345966e01c5cc8af051b17a2c6d36566698c872d51fd5a7` <br/>  
 
 ```
@@ -96,6 +97,12 @@ Completed running 130 tests.
 Number of Tests Failed      = 0
 Number of Tests with Errors = 0
 ********************************************************************************
+```
+
+Job name: jakarta-cdi-extra-tck-glassfish
+
+```
+
 ```
 
   [Jakarta Contexts and Dependency Injection 4.1.0 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/cdi/4.1/cdi-tck-4.1.0-dist.zip), 
