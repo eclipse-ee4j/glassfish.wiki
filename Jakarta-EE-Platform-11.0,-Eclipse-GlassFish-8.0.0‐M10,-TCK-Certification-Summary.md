@@ -345,8 +345,27 @@ Plugability
 Tests run: 18, Failures: 0, Errors: 0, Skipped: 0
 ```
 
-[Jakarta Pages 4.0.0 TCK](https://download.eclipse.org/jakartaee/pages/4.0/jakarta-pages-tck-4.0.0.zip),
+Job name: jakarta-pages-extra-tck-glassfish
+```
+********************************************************************************
+Completed running 18 tests.
+Number of Tests Failed      = 0
+Number of Tests with Errors = 0
+********************************************************************************
+```
+
+Jakarta Pages 4.0 TCK
+
+- [Jakarta Pages 4.0.0 TCK](https://download.eclipse.org/jakartaee/pages/4.0/jakarta-pages-tck-4.0.0.zip),
   SHA-256: `5446aa866601a7c4c425f74054590cfc7f4fc05592a572d399ecc8694e265489` <br/>
+
+```
+********************************************************************************
+Completed running 682 tests.
+Number of Tests Failed      = 0
+Number of Tests with Errors = 0
+********************************************************************************
+```
 
   [Jakarta REST 3.1.0 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/restful-ws/4.0/jakarta-restful-ws-tck-4.0.1.zip), 
   SHA-256: `b6290c1b5b3d2fdd9cc700a999243492a7e27b94a9b6af1974ff4dc5bfbf98f2` <br/>
