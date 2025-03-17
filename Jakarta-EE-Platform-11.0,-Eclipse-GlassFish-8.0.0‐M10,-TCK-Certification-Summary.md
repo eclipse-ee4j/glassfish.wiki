@@ -414,11 +414,48 @@ Old
 [INFO]      [exec] [javatest.batch] ********************************************************************************
 ```
 
-[Jakarta Servlet 6.0.1 TCK](https://download.eclipse.org/jakartaee/servlet/6.1/jakarta-servlet-tck-6.1.1.zip),
-  SHA-256: `ed876365cda298efa7f9005dff4e2e47a25db6db4734b17d74d404041a5da6da` <br/>
+Jakarta Servlet 6.0
 
-  [Jakarta Validation 3.0.1 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/bean-validation/3.1/validation-tck-dist-3.1.1.zip), 
+ - [Jakarta Servlet 6.0.1 TCK](https://download.eclipse.org/jakartaee/servlet/6.1/jakarta-servlet-tck-6.1.1.zip),
+  SHA-256: `ed876365cda298efa7f9005dff4e2e47a25db6db4734b17d74d404041a5da6da` <br/>
+```
+Tests run: 1716, Failures: 0, Errors: 0, Skipped: 7
+```
+
+Job name: jakarta-signature-tck-glassfish
+```
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+```
+
+Job name: jakarta-tags-tck-glassfish
+```
+********************************************************************************
+Completed running 541 tests.
+Number of Tests Failed      = 0
+Number of Tests with Errors = 0
+********************************************************************************
+```
+
+Job name: jakarta-transactions-tck-glassfish
+```
+********************************************************************************
+Completed running 154 tests.
+Number of Tests Failed      = 0
+Number of Tests with Errors = 0
+********************************************************************************
+```
+
+Jakarta Validation 3.0
+
+  - [Jakarta Validation 3.0.1 TCK](https://www.eclipse.org/downloads/download.php?file=/jakartaee/bean-validation/3.1/validation-tck-dist-3.1.1.zip), 
   SHA-256: `bda9de47960845a7c73aa9a1616e4bbed3e346de3516f768819cf5af77bf969f` <br/>
+```
+********************************************************************************
+Completed running 1049 tests.
+Number of Tests Passed      = 1049
+Number of Tests Failed = 0
+********************************************************************************
+```
 
 [Jakarta WebSocket 2.2.0 TCK](https://download.eclipse.org/jakartaee/websocket/2.2/jakarta-websocket-tck-2.2.0.zip),
   SHA-256: `ff50825305bd1318a4e6bdfab21b829cfd8cf89fab8a970f007b52636d3f2629` <br/>
