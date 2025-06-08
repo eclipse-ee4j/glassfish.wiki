@@ -71,7 +71,6 @@ mvn clean install -Ptck -pl :glassfish-external-tck-concurrency
 Standalone variant, 133 tests, 7 minutes:
 ```
 mvn clean install -Ptck -pl :jakarta-connectors-tck,:glassfish-external-tck-connectors
-mvn clean install -Ptck -pl :jakarta-connectors-full-tck,:glassfish-external-tck-connectors-full
 ```
 Platform variant, 477 tests, 33 minutes.
 
