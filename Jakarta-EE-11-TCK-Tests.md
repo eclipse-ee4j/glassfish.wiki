@@ -23,11 +23,10 @@ In 2024 the TCK team made a huge progress with the [refactoring](https://github.
 
 ### Activation
 
-* TODO: antrun, still JEE10 based, however succeeds.
-* 93 tests, 1 minute.
+* 94 tests, under 1 minute.
 
 ```
-mvn clean install -Ptck -pl :jakarta-activation-tck,:glassfish-external-tck-activation
+mvn clean install -Ptck -pl :tck-activation-download,:tck-activation
 ```
 
 ### Application Client
