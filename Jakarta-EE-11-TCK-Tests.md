@@ -39,10 +39,11 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ApplicationClientITes
 
 ### Authentication
 
-* 162 tests, 9 minutes.
+* Requires https://github.com/jakartaee/authentication/pull/242
+* 162 tests, 4 minutes.
 
 ```
-mvn clean install -Ptck -pl :jakarta-authentication-tck,:glassfish-external-tck-authentication
+mvn clean install -Ptck -pl :tck,:tck-authentication-download,:tck-authentication
 ```
 
 ### Authorization
