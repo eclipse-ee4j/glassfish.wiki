@@ -48,9 +48,10 @@ mvn clean install -Ptck -pl :tck,:tck-authentication-download,:tck-authenticatio
 
 ### Authorization
 
-* ? tests, 6 minutes
+* 33 tests, 3 minutes
 ```
-mvn clean install -Ptck -pl :jakarta-authorization-tck,:glassfish-external-tck-authorization
+mvn clean install -Ptck -pl :tck,:tck-authorization-download,:tck-authorization
+
 ```
 
 ### CDI, Contexts and Dependency Injection
