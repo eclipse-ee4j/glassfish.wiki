@@ -56,9 +56,9 @@ mvn clean install -Ptck -pl :tck,:tck-authorization-download,:tck-authorization
 
 ### CDI, Contexts and Dependency Injection
 
-* 1334 tests, 18 minutes.
+* 1335 tests, 10 minutes.
 ```
-mvn clean install -amd -fae -Ptck -pl :glassfish-external-tck-cdi-parent
+mvn clean install -amd -Ptck -pl :tck-cdi
 ```
 
 ### Concurrency
