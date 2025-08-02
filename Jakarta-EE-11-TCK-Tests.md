@@ -116,9 +116,9 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=EjbITest#ejb32 # 825 
 
 ### EL, Expression Language
 
-* 361 tests, 20 seconds
+* 361 tests, 10 seconds
 ```
-mvn clean install -Ptck -pl :jakarta-expression-language-tck,:glassfish-external-tck-expression-language
+mvn clean install -Ptck -pl :tck,:tck-expression-language-download,:tck-expression-language
 ```
 
 ### Faces
