@@ -214,6 +214,13 @@ Platform variant, 138 tests, 16 minutes.
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=RestfulWebservicesITest
 ```
 
+### Security
+
+Standalone variant, 87 tests, 10 minutes.
+```
+mvn clean install -Ptck -pl :jakarta-security-tck,:glassfish-external-tck-security
+```
+
 ### Servlet
 
 Standalone variant, 1694 tests, 58 minutes.
