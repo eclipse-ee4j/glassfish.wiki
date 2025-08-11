@@ -80,31 +80,34 @@ mvn clean install -Ptck -pl :tck,:tck-connectors
 * This is a huge package, so we usually execute it per partes.
 * Tests which wait for timeout for a lot of time, are separated to standalone profiles.
 ```
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,appclient # 90 minutes, 920 tests, 5 errors, 18 skipped
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb30bb
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb30bbEjbLiteConcurrencyTimeout
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb30bbEjbLiteJspTimeoutAnnotated
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb30bbEjbLiteJspTimeoutDescriptor
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb30LiteAppException
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb30LiteDataSource
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb30LiteEnv
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb30LiteRest
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb30LiteSingleton
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb30LiteStatefulConcurrency
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb30LiteStatefulTimeoutAnnotated
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb30LiteStatefulTimeoutDescriptor
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb30Misc
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb30Timer
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb30Zombie
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb32LiteTimerBasic
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb32LiteTimerInterceptor
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb32LiteTimerMisc
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleAuto
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleAutoDescriptorExpressionLifecycle
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleExpire
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleTx
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleTxNonPersistent
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb32Misc
+# 90 minutes, 920 tests, 5 errors, 18 skipped
+# Overlaps with other tests
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,appclient
+
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bb
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbEjbLiteConcurrencyTimeout
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbEjbLiteJspTimeoutAnnotated
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbEjbLiteJspTimeoutDescriptor
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteAppException
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteDataSource
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteEnv
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteRest
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteSingleton
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteStatefulConcurrency
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteStatefulTimeoutAnnotated
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteStatefulTimeoutDescriptor
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Misc
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Timer
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Zombie
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerBasic
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerInterceptor
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerMisc
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleAuto
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleAutoDescriptorExpressionLifecycle
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleExpire
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleTx
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleTxNonPersistent
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32Misc
 ```
 
 ### EL, Expression Language
