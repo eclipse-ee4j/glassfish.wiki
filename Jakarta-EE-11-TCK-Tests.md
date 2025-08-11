@@ -80,7 +80,7 @@ mvn clean install -Ptck -pl :tck,:tck-connectors
 * This is a huge package, so we usually execute it per partes.
 * Tests which wait for timeout for a lot of time, are separated to standalone profiles.
 ```
-mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,appclient #
+mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,appclient # 90 minutes, 920 tests, 5 errors, 18 skipped
 mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb30bb
 mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb30bbEjbLiteConcurrencyTimeout
 mvn clean install -Ptck -pl :tck,:glassfish-runner,:tck-enterprise-beans -Pfull,ejb30bbEjbLiteJspTimeoutAnnotated
