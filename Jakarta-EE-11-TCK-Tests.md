@@ -80,12 +80,17 @@ mvn clean install -Ptck -pl :tck,:tck-connectors
 * This is a huge package, so we usually execute it per partes.
 * Tests which wait for timeout for a lot of time, are separated to standalone profiles.
 ```
-# 90 minutes, 920 tests, 5 errors, 18 skipped
+# 90 minutes, 920 tests, 5 errors, 18 skipped, FIXME
 # Overlaps with other tests
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,appclient
 
+# 3 hours, 1029 tests
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bb
+
+# 13 minutes, 36 tests
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbEjbLiteConcurrencyTimeout
+
+#
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbEjbLiteJspTimeoutAnnotated
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbEjbLiteJspTimeoutDescriptor
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteAppException
