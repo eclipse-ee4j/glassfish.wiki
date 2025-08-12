@@ -114,7 +114,9 @@ mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteSingleton
 # 61 tests, 21 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteStatefulConcurrency
 
+# 11 tests, 91 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteStatefulTimeoutAnnotated
+
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteStatefulTimeoutDescriptor
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Misc
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Timer
