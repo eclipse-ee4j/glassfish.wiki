@@ -122,7 +122,10 @@ mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteStatefulTimeou
 
 # 228 tests, 9 errors, 26 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Misc
+
+# 198 tests, 91 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Timer
+
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Zombie
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerBasic
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerInterceptor
