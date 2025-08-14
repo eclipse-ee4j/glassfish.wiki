@@ -141,10 +141,13 @@ mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerMisc
 # 36 tests, 17 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleAuto
 
+# 216 tests, 29 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleAutoDescriptorExpressionLifecycle
 
+# 160 tests, 41 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleExpire
 
+# 52 tests, 34 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleTx
 
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleTxNonPersistent
