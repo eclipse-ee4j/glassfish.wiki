@@ -171,6 +171,10 @@ mvn clean install -Ptck -pl :tck,:tck-expression-language-download,:tck-expressi
 ```
 mvn clean install -Ptck -pl :tck-faces-download,:tck-faces
 ```
+Or if you need to run just a part of it:
+```
+mvn clean install -Ptck -pl :tck-faces -Pcustom -Dtck.modules=org.eclipse.ee4j.tck.faces.faces22:pom
+```
 
 ### JDBC
 
