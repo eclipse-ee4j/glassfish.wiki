@@ -167,6 +167,7 @@ mvn clean install -Ptck -pl :tck,:tck-expression-language-download,:tck-expressi
 ### Faces
 
 * ? tests, need 3 hours to pass.
+* flaky, waits for the next release including https://github.com/jakartaee/faces/pull/2050 and other PRs made to master.
 ```
 mvn clean install -Ptck -pl :jakarta-faces-tck,:glassfish-external-tck-faces
 ```
