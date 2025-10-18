@@ -23,4 +23,5 @@ This wiki is for information related mostly to the development of Eclipse GlassF
 # How to Develop Eclipse GlassFish
 
 * Short howto for GlassFish developers: https://github.com/eclipse-ee4j/glassfish?tab=readme-ov-file#eclipse-glassfish
+* [Tutorial to create Admin Console plugins with Jakarta Faces](admin-console-faces-tutorial.adoc)
 * [TCK Tests](https://github.com/eclipse-ee4j/glassfish/wiki/TCK-Tests)
