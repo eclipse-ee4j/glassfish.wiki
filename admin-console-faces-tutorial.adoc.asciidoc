@@ -7,6 +7,8 @@
 
 This tutorial demonstrates how to create a new Jakarta Faces (JSF) page in the GlassFish Admin Console and integrate it into the sidebar navigation. The example creates a "Hello World" page that displays a message retrieved from a CDI bean.
 
+== Functional example 
+
 For a complete functioning example, see the https://github.com/eclipse-ee4j/glassfish/tree/example_admin-console-faces-plugin[example_admin-console-faces-plugin] branch in GlassFish repository.
 
 == Prerequisites
