@@ -14,6 +14,10 @@ Prerequisities are:
 * Maven 3.9.6+
 * Ant 1.10.14+
 * Docker host(s)
+* ```
+  mvn clean install -Ptck -pl :tck,glassfish-runner
+  ```
+
 
 Or you can use precreated docker node for these builds: [dmatej/glassfish-jenkins-node](https://hub.docker.com/r/dmatej/glassfish-jenkins-node/tags) for builds on your Jenkins.
 
