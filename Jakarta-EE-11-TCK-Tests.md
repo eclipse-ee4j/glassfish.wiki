@@ -77,7 +77,9 @@ mvn clean install -Ptck -pl :tck-concurrency
 mvn clean install -Ptck -pl :tck,:tck-connectors
 ```
 ### Data
-* 99 + ? tests, 60 seconds
+* 99 + 94 tests, 70 seconds
+* The tck-data-nosql module has issues with mongo incompatibility with latest docker and linux kernel versions. See comments.
+  Mongo 8.2.11 fails 6 tests, later don't start. Use `-Dmongodb.version=latest` where you replace latest with another docker image version.
 ```
 mvn clean install -Ptck -pl :tck-data -amd 
 ```
