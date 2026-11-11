@@ -231,7 +231,7 @@ mvn clean install -amd -fae -Ptck -pl :glassfish-external-tck-microprofile
 
 * 682 tests, 6 minutes
 ```
-mvn clean install -Ptck -pl :javatest,:jakarta-pages-tck,:glassfish-external-tck-pages
+mvn clean install -Ptck -pl :tck-pages,:tck-pages-platform
 ```
 
 ### Pages - Tags
