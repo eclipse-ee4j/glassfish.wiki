@@ -229,7 +229,7 @@ mvn clean install -amd -fae -Ptck -pl :glassfish-external-tck-microprofile
 
 ### Pages
 
-* 682 tests, 6 minutes
+* 682 + 28 tests, 50 + 20 seconds
 ```
 mvn clean install -Ptck -pl :tck-pages,:tck-pages-platform
 ```
