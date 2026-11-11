@@ -11,8 +11,6 @@ All TCK tests can be executed directly from the GlassFish git repository (_IN PR
 Prerequisities are:
 
 * JDK21
-* Maven 3.9.6+
-* Ant 1.10.14+
 * Docker host(s)
 * ```
   mvn clean install -Ptck -pl :tck,glassfish-runner
@@ -77,6 +75,11 @@ mvn clean install -Ptck -pl :tck-concurrency
 * 457 tests, 9 minutes:
 ```
 mvn clean install -Ptck -pl :tck,:tck-connectors
+```
+### Data
+* 
+```
+mvn clean install -Ptck -pl :tck-data -amd
 ```
 
 ### EJB, Enterprise Beans
