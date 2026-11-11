@@ -77,9 +77,9 @@ mvn clean install -Ptck -pl :tck-concurrency
 mvn clean install -Ptck -pl :tck,:tck-connectors
 ```
 ### Data
-* 
+* 99 + ? tests, 60 seconds
 ```
-mvn clean install -Ptck -pl :tck-data -amd
+mvn clean install -Ptck -pl :tck-data -amd 
 ```
 
 ### EJB, Enterprise Beans
@@ -228,10 +228,10 @@ mvn clean install -amd -fae -Ptck -pl :glassfish-external-tck-microprofile
 ```
 
 ### Pages
-
-* 682 + 28 tests, 50 + 20 seconds
 ```
-mvn clean install -Ptck -pl :tck-pages,:tck-pages-platform
+mvn clean install -Ptck -pl :tck-pages-download
+mvn clean install -Ptck -pl :tck-pages # 682 tests, 50 seconds
+mvn clean install -Ptck -pl :tck-pages-platform # 28 tests, 30 seconds
 ```
 
 ### Pages - Tags
