@@ -294,9 +294,9 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=TransactionsITest#xa 
 
 ### Validation
 
-* 1049 tests, 6 minutes.
+* 1049 tests (35 failing), 6 minutes.
 ```
-mvn clean install -Ptck -pl :glassfish-external-tck-validation
+mvn clean install -amd -Ptck -pl :tck-validation
 ```
 
 ### WebSocket
