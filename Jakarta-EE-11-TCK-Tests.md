@@ -294,7 +294,7 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=TransactionsITest#xa 
 
 ### Validation
 
-* 1049 tests (35 failing), 6 minutes.
+* 1049 tests, 3 minutes.
 ```
 mvn clean install -amd -Ptck -pl :tck-validation
 ```
