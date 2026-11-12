@@ -48,7 +48,7 @@ mvn clean install -Ptck -pl :tck,:tck-authentication-download,:tck-authenticatio
 
 ### Authorization
 
-* 33 tests, 3 minutes
+* 53 tests, 90 seconds
 ```
 mvn clean install -Ptck -pl :tck,:tck-authorization-download,:tck-authorization
 
