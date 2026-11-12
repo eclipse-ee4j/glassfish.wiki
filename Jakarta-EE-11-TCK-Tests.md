@@ -89,14 +89,16 @@ mvn clean install -Ptck -pl :tck-data -amd
 * This is a huge package, so we usually execute it per partes.
 * Tests which wait for timeout for a lot of time, are separated to standalone profiles.
 ```
-# 90 minutes, 920 tests, 5 errors, 18 skipped, FIXME
+# 90 minutes, 903 tests, 1 error, 18 skipped, FIXME
 # Overlaps with other tests
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,appclient
+# [ERROR]   ClientTest.initializationError » Deployment Could not deploy ejb3_bb_stateless_enventry.ear as ejb3_bb_stateless_enventry
 
-# 3 hours, 1029 tests
+# 3 hours, 1012 tests, 1 error
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bb
+# [ERROR]   ClientTest.initializationError » Deployment Could not deploy ejb3_bb_stateless_enventry.ear as ejb3_bb_stateless_enventry
 
-# 13 minutes, 36 tests
+# 26 tests, 13 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbEjbLiteConcurrencyTimeout
 
 # 6 tests, 54 minutes
@@ -105,19 +107,19 @@ mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbEjbLiteJspTimeou
 # 6 tests, 54 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbEjbLiteJspTimeoutDescriptor
 
-# 292 tests, 1 minute
+# 292 tests, 50 seconds
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteAppException
 
-# 23 tests, 1 minute
+# 23 tests, 35 seconds
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteDataSource
 
-# 24 tests, 1 minute
+# 24 tests, 36 seconds
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteEnv
 
-# 1154 tests, 7 minutes
+# 1154 tests, 6 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteRest
 
-# 184 tests, 13 minutes
+# 184 tests, 14 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteSingleton
 
 # 61 tests, 21 minutes
@@ -129,16 +131,16 @@ mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteStatefulTimeou
 # 11 tests, 92 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteStatefulTimeoutDescriptor
 
-# 228 tests, 9 errors, 26 minutes
+# 228 tests, 26 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Misc
 
-# 198 tests, 91 minutes
+# 178 tests, 51 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Timer
 
-# 1 test, 3 minutes
+# 1 test, 150 seconds
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Zombie
 
-# 40 tests, 21 tests
+# 40 tests, 21 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerBasic
 
 # 60 tests, 8 minutes
