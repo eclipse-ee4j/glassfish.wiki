@@ -146,7 +146,7 @@ mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerBasic
 # 60 tests, 8 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerInterceptor
 
-# 64 tests, 7 minutes
+# 8 tests, 38 seconds
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerMisc
 
 # 36 tests, 17 minutes
