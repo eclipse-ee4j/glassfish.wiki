@@ -24,7 +24,6 @@ In 2024 the TCK team made a huge progress with the [refactoring](https://github.
 # Parts of the TCK Set
 
 ### Activation
-
 * 94 tests, under 1 minute.
 
 ```
@@ -32,22 +31,19 @@ mvn clean install -Ptck -pl :tck-activation-download,:tck-activation
 ```
 
 ### Application Client
-
-* TODO: Still JEE10 Platform based, fails to start the server.
+🔥 TODO: Still JEE10 Platform based, fails to start the server.
  
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ApplicationClientITest
 ```
 
 ### Authentication
-
 * 162 tests, 3 minutes.
 ```
 mvn clean install -Ptck -pl :tck,:tck-authentication-download,:tck-authentication
 ```
 
 ### Authorization
-
 * 53 tests, 90 seconds
 ```
 mvn clean install -Ptck -pl :tck,:tck-authorization-download,:tck-authorization
@@ -55,25 +51,23 @@ mvn clean install -Ptck -pl :tck,:tck-authorization-download,:tck-authorization
 ```
 
 ### CDI, Contexts and Dependency Injection
-
 * 1335 tests, 6 minutes.
 ```
 mvn clean install -amd -Ptck -pl :tck-cdi
 ```
 
 ### Concurrency
-
-* 295 tests, 12 minutes.
+* 295 tests, 11 minutes.
 ```
 mvn clean install -Ptck -pl :tck-concurrency
 ```
 
 ### Connectors
-
-* 457 tests, 9 minutes:
+* 308 tests, 8 minutes:
 ```
 mvn clean install -Ptck -pl :tck,:tck-connectors
 ```
+
 ### Data
 * 99 + 94 tests, 70 seconds
 * The tck-data-nosql module has issues with mongo incompatibility with latest docker and linux kernel versions. See comments.
@@ -187,7 +181,7 @@ mvn clean install -Ptck -pl :tck-faces -Pcustom -Dtck.modules=org.eclipse.ee4j.t
 
 ### JDBC
 
-* TODO: Still based on JEE10 Platform.
+🔥 TODO: Still based on JEE10 Platform.
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=JdbcITest#appClient # 1231 tests, 150 minutes.
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=JdbcITest#ejb # 1231 tests, 150 minutes.
@@ -197,7 +191,7 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=JdbcITest#servlet # 1
 
 ### JSON
 
-* TODO: Still based on JEE10 Platform.
+🔥 TODO: Still based on JEE10 Platform.
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=JSONITest#jsonb # 18 tests, 9 minutes.
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=JSONITest#jsonp # 76 tests, 12 minutes.
@@ -210,21 +204,21 @@ ClassSelector [className = 'ee.jakarta.tck.jsonp.api.jsonobjecttests.ClientTests
 
 ### Mail
 
-* TODO: Still based on JEE10 Platform.
+🔥 TODO: Still based on JEE10 Platform.
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=MailITest
 ```
 
 ### Messaging
 
-* TODO: Still based on JEE10 Platform.
+🔥 TODO: Still based on JEE10 Platform.
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=MessagingITest
 ```
 
 ### Microprofile
 
-* TODO: Fails due to OSGI error.
+🔥 TODO: Fails due to OSGI error.
 ```
 mvn clean install -amd -fae -Ptck -pl :glassfish-external-tck-microprofile
 ```
@@ -239,14 +233,14 @@ mvn clean install -Ptck -pl :tck-pages-platform # 28 tests, 30 seconds
 ### Pages - Tags
 
 * 542 tests, 19 minutes.
-* TODO: Still JEE10 based, uses antrun, 501 passed, 31 failed.
+🔥 TODO: Still JEE10 based, uses antrun, 501 passed, 31 failed.
 ```
 mvn clean install -Ptck -pl :jakarta-pages-tags-tck,:glassfish-external-tck-pages-tags
 ```
 
 ### Persistence
 
-* TODO: Still based on JEE10 Platform.
+🔥 TODO: Still based on JEE10 Platform.
 
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#appManaged # 1749 tests, 5-6 hours.
@@ -274,7 +268,7 @@ mvn clean install -Ptck -pl :jakarta-servlet-tck,:glassfish-external-tck-servlet
 
 ### SOAP Webservices
 
-* TODO: Still based on JEE10 Platform.
+🔥 TODO: Still based on JEE10 Platform.
 
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=WebservicesITest#webservices12 # 242 tests, 96 minutes.
@@ -283,7 +277,7 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=WebservicesITest#webs
 
 ### Transactions
 
-* TODO: Still based on JEE10 Platform
+🔥 TODO: Still based on JEE10 Platform
 
 ```
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=TransactionsITest#jta # 141 tests, 17 minutes.
