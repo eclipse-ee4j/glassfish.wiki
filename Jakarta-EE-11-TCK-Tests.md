@@ -40,13 +40,13 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ApplicationClientITes
 ### Authentication
 * 162 tests, 3 minutes.
 ```
-mvn clean install -Ptck -pl :tck,:tck-authentication-download,:tck-authentication
+mvn clean install -Ptck -pl :tck-authentication-download,:tck-authentication
 ```
 
 ### Authorization
 * 53 tests, 90 seconds
 ```
-mvn clean install -Ptck -pl :tck,:tck-authorization-download,:tck-authorization
+mvn clean install -Ptck -pl :tck-authorization-download,:tck-authorization
 
 ```
 
@@ -65,7 +65,7 @@ mvn clean install -Ptck -pl :tck-concurrency
 ### Connectors
 * 308 tests, 8 minutes:
 ```
-mvn clean install -Ptck -pl :tck,:tck-connectors
+mvn clean install -Ptck -pl :tck-connectors
 ```
 
 ### Data
@@ -164,7 +164,7 @@ mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32Misc
 
 * 361 tests, 10 seconds
 ```
-mvn clean install -Ptck -pl :tck,:tck-expression-language-download,:tck-expression-language
+mvn clean install -Ptck -pl :tck-expression-language-download,:tck-expression-language
 ```
 
 ### Faces
