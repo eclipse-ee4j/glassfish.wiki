@@ -1,6 +1,6 @@
 # Introduction
 
-WARNING: This file is actually updated until I remove this message. 
+🔥🔥🔥 WARNING: This file is actually updated until I remove this message. 🔥🔥🔥
 
 Watch these links: 
 * TCK 11 Project: https://github.com/orgs/jakartaee/projects/12/views/2
@@ -10,10 +10,10 @@ Watch these links:
 All TCK tests can be executed directly from the GlassFish git repository (_IN PROGRESS, MANY WILL FAIL_).
 Prerequisities are:
 
-* JDK21
+* JDK21 or JDK25 with few exceptions
 * Docker host(s)
 * ```
-  mvn clean install -Ptck -pl :tck,glassfish-runner
+  mvn clean install -Ptck -pl :tck,glassfish-tck-runner
   ```
 
 
