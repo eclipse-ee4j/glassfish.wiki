@@ -170,6 +170,7 @@ mvn clean install -Ptck -pl :tck-expression-language-download,:tck-expression-la
 ### Faces
 
 * ? tests, need 150 minutes.
+* See https://github.com/jakartaee/faces/pull/2279 - tck breaks locally for now, it seems it is caused by some dependency update, I expect it will start breaking Jenkins later too, so this PR is required to be merged and released in TCK 4.1.3. 
 ```
 mvn clean install -Ptck -pl :tck-faces-download,:tck-faces
 ```
