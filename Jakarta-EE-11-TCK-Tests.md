@@ -175,6 +175,9 @@ mvn clean install -Ptck -pl :tck-faces-download,:tck-faces
 ```
 Or if you need to run just a part of it:
 ```
+# Install our parent, so test poms would not need to download it
+mvn clean install -Ptck -pl :tck-faces -Dexec.skip=true 
+# Run tests
 mvn clean install -Ptck -pl :tck-faces -Pcustom -Dtck.modules=org.eclipse.ee4j.tck.faces.faces22:pom
 mvn clean install -Ptck -pl :tck-faces -Pcustom -Dtck.modules=:faceletsTemplate
 ```
