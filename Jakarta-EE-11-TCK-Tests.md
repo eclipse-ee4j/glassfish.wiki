@@ -185,12 +185,10 @@ mvn clean install -Ptck -pl :tck-faces -Pcustom -Dtck.modules=:faceletsTemplate
 
 ### JDBC
 
-🔥 TODO: Still based on JEE10 Platform.
+2462 tests, 5 minutes.
+Commented out variant with appclient takes more than an hour. As TCK Jenkins runs just the first one, I did the same for now.
 ```
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=JdbcITest#appClient # 1231 tests, 150 minutes.
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=JdbcITest#ejb # 1231 tests, 150 minutes.
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=JdbcITest#jsp # 1231 tests, 120 minutes.
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=JdbcITest#servlet # 1231 tests, 120 minutes.
+mvn clean install -Ptck -pl :tck-jdbc
 ```
 
 ### JSON
