@@ -255,7 +255,7 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#stat
 
 ### REST
 
-* 2796 tests, 7 minutes.
+* 2796 + 1 tests, 7 minutes.
 ```
 mvn clean install -Ptck -pl :tck-rest,:tck-rest-cdi
 ```
