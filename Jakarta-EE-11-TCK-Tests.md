@@ -194,9 +194,9 @@ mvn clean install -Ptck -pl :tck-jdbc
 ### JSON
 
 ```
-mvn clean install -Ptck -pl :json -amd 
+mvn clean install -Ptck -pl :json -amd # 63 seconds
 # Or one by one
-mvn clean install -Ptck -pl :jsonb # 290 tests
+mvn clean install -Ptck -pl :jsonb # 293 tests
 mvn clean install -Ptck -pl :jsonp # 179 tests
 mvn clean install -Ptck -pl :jsonp-pluggability # 18 tests
 ```
