@@ -257,7 +257,7 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#stat
 
 * 2796 tests, 7 minutes.
 ```
-mvn clean install -Ptck -pl :jakarta-rest-tck,:glassfish-external-tck-rest
+mvn clean install -Ptck -pl :tck-rest,:tck-rest-cdi
 ```
 
 ### Servlet
