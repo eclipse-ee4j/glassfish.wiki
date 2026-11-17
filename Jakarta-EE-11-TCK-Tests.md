@@ -203,9 +203,9 @@ mvn clean install -Ptck -pl :jsonp-pluggability # 18 tests
 
 ### Mail
 
-🔥 TODO: Still based on JEE10 Platform.
+112 tests, 3 minutes.
 ```
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=MailITest
+mvn clean install -Ptck -pl :tck-mail 
 ```
 
 ### Messaging
