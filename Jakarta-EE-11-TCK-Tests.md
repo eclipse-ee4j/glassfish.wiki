@@ -210,9 +210,11 @@ mvn clean install -Ptck -pl :tck-mail
 
 ### Messaging
 
-? tests ? minutes
 ```
-mvn clean install -Ptck -pl :tck-messaging
+mvn clean install -Ptck -pl :tck-messaging # 903 tests, 2 failures, 20 minutes
+[ERROR] Errors: 
+[ERROR]   TxTopicTestsIT.transactionRollbackOnSessionCloseReceiveTopicTest:418  transactionRollbackOnSessionCloseReceiveTopicTest
+[ERROR]   TxTopicTestsIT.txRollbackOnConnectionCloseReceiveTopicTest:678  txRollbackOnConnectionCloseReceiveTopicTest
 ```
 
 ### Microprofile
