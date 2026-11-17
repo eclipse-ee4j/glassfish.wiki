@@ -210,9 +210,9 @@ mvn clean install -Ptck -pl :tck-mail
 
 ### Messaging
 
-🔥 TODO: Still based on JEE10 Platform.
+? tests ? minutes
 ```
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=MessagingITest
+mvn clean install -Ptck -pl :tck-messaging
 ```
 
 ### Microprofile
