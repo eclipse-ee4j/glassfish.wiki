@@ -185,7 +185,7 @@ mvn clean install -Ptck -pl :tck-faces -Pcustom -Dtck.modules=:faceletsTemplate
 
 ### JDBC
 
-2462 tests, 5 minutes.
+2462 tests, 4 minutes.
 Commented out variant with appclient takes more than an hour. As TCK Jenkins runs just the first one, I did the same for now.
 ```
 mvn clean install -Ptck -pl :tck-jdbc
