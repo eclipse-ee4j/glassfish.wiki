@@ -225,10 +225,10 @@ mvn clean install -Ptck -pl :tck-messaging-jms-platform -Pappclient,ee20 # 66 te
 
 ### Microprofile
 ```
-mvn clean install -amd -fae -Ptck -pl :tck-microprofile-config
-mvn clean install -amd -fae -Ptck -pl :tck-microprofile-health
-mvn clean install -amd -fae -Ptck -pl :tck-microprofile-jwt
-mvn clean install -amd -fae -Ptck -pl :tck-microprofile-rest-client
+mvn clean install -amd -fae -Ptck -pl :tck-microprofile-config # 378 tests, 55 seconds
+mvn clean install -amd -fae -Ptck -pl :tck-microprofile-health # 28 tests, 41 seconds
+mvn clean install -amd -fae -Ptck -pl :tck-microprofile-jwt # 208 tests, 63 seconds
+mvn clean install -amd -fae -Ptck -pl :tck-microprofile-rest-client # 232 tests, 302 seconds
 ```
 ### MVC
 ```
