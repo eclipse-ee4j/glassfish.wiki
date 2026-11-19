@@ -77,7 +77,6 @@ mvn clean install -Ptck -pl :tck-data -amd
 ```
 
 ### EJB, Enterprise Beans
-
 * This is a huge package, so we usually execute it per partes.
 * Tests which wait for timeout for a lot of time, are separated to standalone profiles.
 ```
@@ -161,14 +160,12 @@ mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32Misc
 ```
 
 ### EL, Expression Language
-
 * 361 tests, 10 seconds
 ```
 mvn clean install -Ptck -pl :tck-expression-language-download,:tck-expression-language
 ```
 
 ### Faces
-
 * ? tests, need 150 minutes.
 * See https://github.com/jakartaee/faces/pull/2279 - tck breaks locally for now, it seems it is caused by some dependency update, I expect it will start breaking Jenkins later too, so this PR is required to be merged and released in TCK 4.1.3. 
 ```
@@ -184,7 +181,6 @@ mvn clean install -Ptck -pl :tck-faces -Pcustom -Dtck.modules=:faceletsTemplate
 ```
 
 ### JDBC
-
 2462 tests, 4 minutes.
 Commented out variant with appclient takes more than an hour. As TCK Jenkins runs just the first one, I did the same for now.
 ```
@@ -192,7 +188,6 @@ mvn clean install -Ptck -pl :tck-jdbc
 ```
 
 ### JSON
-
 ```
 mvn clean install -Ptck -pl :tck-json -amd # 63 seconds
 # Or one by one
@@ -202,14 +197,12 @@ mvn clean install -Ptck -pl :tck-jsonp-pluggability # 18 tests
 ```
 
 ### Mail
-
 112 tests, 3 minutes.
 ```
 mvn clean install -Ptck -pl :tck-mail 
 ```
 
 ### Messaging
-
 ```
 mvn clean install -Ptck -pl :tck-messaging-jms # 903 tests, 2 failures, 20 minutes
 [ERROR] Errors: 
@@ -231,6 +224,7 @@ mvn clean install -amd -fae -Ptck -pl :tck-microprofile-jwt # 208 tests, 63 seco
 mvn clean install -amd -fae -Ptck -pl :tck-microprofile-rest-client # 232 tests, 302 seconds
 ```
 ### MVC
+135 tests, 6 minutes
 ```
 mvn clean install -Ptck -pl :tck-mvc
 ```
@@ -243,7 +237,6 @@ mvn clean install -Ptck -pl :tck-pages-platform # 28 tests, 30 seconds
 ```
 
 ### Pages - Tags
-
 * 542 tests, 19 minutes.
 🔥 TODO: Still JEE10 based, uses antrun, 501 passed, 31 failed.
 ```
