@@ -297,7 +297,7 @@ mvn clean install -amd -Ptck -pl :tck-validation
 ```
 
 ### WebSocket
-
+* FIXME: Maven Central contains websocket-tck-spec-tests 2.2.0 without several resource files missing. Zip from Eclipse downloads is ok.
 * 737 tests, 3 minutes.
 ```
 mvn clean install -Ptck -pl :tck-websocket-download,:tck-websocket
