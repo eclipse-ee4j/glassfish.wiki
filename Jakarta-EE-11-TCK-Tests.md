@@ -236,11 +236,10 @@ mvn clean install -Ptck -pl :tck-pages # 682 tests, 50 seconds
 mvn clean install -Ptck -pl :tck-pages-platform # 28 tests, 30 seconds
 ```
 
-### Pages - Tags
-* 542 tests, 19 minutes.
-🔥 TODO: Still JEE10 based, uses antrun, 501 passed, 31 failed.
+### Tags
+* 541 tests, 57 seconds
 ```
-mvn clean install -Ptck -pl :jakarta-pages-tags-tck,:glassfish-external-tck-pages-tags
+mvn clean install -Ptck -pl :tck-tags
 ```
 
 ### Persistence
