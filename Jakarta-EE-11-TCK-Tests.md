@@ -298,7 +298,7 @@ mvn clean install -amd -Ptck -pl :tck-validation
 
 ### WebSocket
 
-* 737 tests, 2 minutes.
+* 737 tests, 3 minutes.
 ```
-mvn clean install -Ptck -pl :tck-websocket
+mvn clean install -Ptck -pl :tck-websocket-download,:tck-websocket
 ```
