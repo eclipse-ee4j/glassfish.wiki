@@ -65,7 +65,8 @@ mvn clean install -Ptck -pl :tck-concurrency
 ### Connectors
 * 308 (javatest) + 151 (appclient) tests, 9 minutes:
 ```
-mvn clean install -Ptck -pl :tck-connectors
+mvn clean install -Ptck -pl :tck-connectors -Pjavatest # 308 tests, 81 seconds
+mvn clean install -Ptck -pl :tck-connectors -Pappclient # 151 tests, 7,5 minutes
 ```
 
 ### Data
