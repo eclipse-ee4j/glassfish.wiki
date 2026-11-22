@@ -257,16 +257,18 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#stat
 ```
 
 ### REST
-
 * 2796 + 1 tests, 7 minutes.
 ```
 mvn clean install -Ptck -pl :tck-rest,:tck-rest-cdi
 ```
+# Security
+* ? tests, ? minutes
+```
+mvn clean install -Ptck -pl :tck-security
+```
 
 ### Servlet
-
 * Standalone variant, 1716 tests, 16 minutes.
-* Already updated to JEE11
 ```
 mvn clean install -Ptck -pl :jakarta-servlet-tck,:glassfish-external-tck-servlet
 ```
