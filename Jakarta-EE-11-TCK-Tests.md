@@ -213,7 +213,7 @@ mvn clean install -Ptck -pl :tck-messaging-jms # 903 tests, 2 failures, 20 minut
 mvn clean install -Ptck -pl :tck-messaging-jms-platform -Pjavatest # 1578 tests, 31 minutes
 mvn clean install -Ptck -pl :tck-messaging-jms-platform -Pappclient,core # 1221 tests, 58 minutes
 mvn clean install -Ptck -pl :tck-messaging-jms-platform -Pappclient,core20 # 458 tests, 48 minutes
-mvn clean install -Ptck -pl :tck-messaging-jms-platform -Pappclient,ee # 187 tests, 70 minutes
+mvn clean install -Ptck -pl :tck-messaging-jms-platform -Pappclient,ee # 187 tests, 16 minutes
 mvn clean install -Ptck -pl :tck-messaging-jms-platform -Pappclient,ee20 # 66 tests, 80 minutes
 ```
 
