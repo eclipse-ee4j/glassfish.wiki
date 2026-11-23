@@ -214,7 +214,7 @@ mvn clean install -Ptck -pl :tck-messaging-jms-platform -Pjavatest # 1578 tests,
 mvn clean install -Ptck -pl :tck-messaging-jms-platform -Pappclient,core # 1221 tests, 58 minutes
 mvn clean install -Ptck -pl :tck-messaging-jms-platform -Pappclient,core20 # 458 tests, 48 minutes
 mvn clean install -Ptck -pl :tck-messaging-jms-platform -Pappclient,ee # 187 tests, 16 minutes
-mvn clean install -Ptck -pl :tck-messaging-jms-platform -Pappclient,ee20 # 66 tests, 80 minutes
+mvn clean install -Ptck -pl :tck-messaging-jms-platform -Pappclient,ee20 # 66 tests, 38 minutes
 ```
 
 ### Microprofile
@@ -261,10 +261,10 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#stat
 ```
 mvn clean install -Ptck -pl :tck-rest,:tck-rest-cdi
 ```
-# Security
+### Security
 * ? tests, ? minutes
 ```
-mvn clean install -Ptck -pl :tck-security
+mvn clean install -Ptck -pl :tck-security-download,:tck-security
 ```
 
 ### Servlet
