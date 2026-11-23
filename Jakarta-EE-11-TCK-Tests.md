@@ -268,9 +268,9 @@ mvn clean install -Ptck -pl :tck-security-download,:tck-security
 ```
 
 ### Servlet
-* Standalone variant, 1716 tests, 16 minutes.
+* 1716 tests, 14 minutes.
 ```
-mvn clean install -Ptck -pl :jakarta-servlet-tck,:glassfish-external-tck-servlet
+mvn clean install -Ptck -pl :tck-servlet
 ```
 
 ### SOAP Webservices
