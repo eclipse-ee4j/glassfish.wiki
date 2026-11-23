@@ -225,9 +225,15 @@ mvn clean install -amd -fae -Ptck -pl :tck-microprofile-jwt # 208 tests, 63 seco
 mvn clean install -amd -fae -Ptck -pl :tck-microprofile-rest-client # 232 tests, 302 seconds
 ```
 ### MVC
-135 tests, 6 minutes
+* 135 tests, 6 minutes
 ```
 mvn clean install -Ptck -pl :tck-mvc
+```
+
+### NoSQL
+* 112 tests, 76 seconds
+```
+mvn clean install -Ptck -pl :tck-nosql
 ```
 
 ### Pages
