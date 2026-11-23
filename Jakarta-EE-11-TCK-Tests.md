@@ -262,7 +262,7 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#stat
 mvn clean install -Ptck -pl :tck-rest,:tck-rest-cdi
 ```
 ### Security
-* ? tests, ? minutes
+* 133 tests, 10 minutes
 ```
 mvn clean install -Ptck -pl :tck-security-download,:tck-security
 ```
