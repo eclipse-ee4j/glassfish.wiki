@@ -245,9 +245,10 @@ mvn clean install -Ptck -pl :tck-tags
 
 ### Persistence
 
-🔥 TODO: Still based on JEE10 Platform.
-
 ```
+mvn clean install -Ptck -pl :tck-persistence-platform # 3814 (javatest) + 3 (cdi) tests, 10 minutes
+
+
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#appManaged # 1749 tests, 5-6 hours.
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#appManagedNoTx # 1887 tests, 5-6 hours.
 mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#pmServlet # 1895 tests, 96 minutes.
