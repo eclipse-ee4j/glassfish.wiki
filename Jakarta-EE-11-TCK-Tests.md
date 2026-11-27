@@ -205,16 +205,11 @@ mvn clean install -Ptck -pl :tck-mail
 
 ### Messaging
 ```
-mvn clean install -Ptck -pl :tck-messaging-jms # 903 tests, 2 failures, 20 minutes
-[ERROR] Errors: 
-[ERROR]   TxTopicTestsIT.transactionRollbackOnSessionCloseReceiveTopicTest:418  transactionRollbackOnSessionCloseReceiveTopicTest
-[ERROR]   TxTopicTestsIT.txRollbackOnConnectionCloseReceiveTopicTest:678  txRollbackOnConnectionCloseReceiveTopicTest
-
-mvn clean install -Ptck -pl :tck-messaging-jms-platform -Pjavatest # 1578 tests, 31 minutes
-mvn clean install -Ptck -pl :tck-messaging-jms-platform -Pappclient,core # 1221 tests, 58 minutes
-mvn clean install -Ptck -pl :tck-messaging-jms-platform -Pappclient,core20 # 458 tests, 48 minutes
-mvn clean install -Ptck -pl :tck-messaging-jms-platform -Pappclient,ee # 187 tests, 16 minutes
-mvn clean install -Ptck -pl :tck-messaging-jms-platform -Pappclient,ee20 # 66 tests, 38 minutes
+mvn clean install -Ptck -pl :tck-messaging -Pjavatest # 1578 tests, 31 minutes
+mvn clean install -Ptck -pl :tck-messaging -Pappclient,core # 1221 tests, 58 minutes
+mvn clean install -Ptck -pl :tck-messaging -Pappclient,core20 # 458 tests, 48 minutes
+mvn clean install -Ptck -pl :tck-messaging -Pappclient,ee # 187 tests, 16 minutes
+mvn clean install -Ptck -pl :tck-messaging -Pappclient,ee20 # 66 tests, 38 minutes
 ```
 
 ### Microprofile
