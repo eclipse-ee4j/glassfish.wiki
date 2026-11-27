@@ -25,16 +25,14 @@ In 2024 the TCK team made a huge progress with the [refactoring](https://github.
 
 ### Activation
 * 94 tests, under 1 minute.
-
 ```
 mvn clean install -Ptck -pl :tck-activation-download,:tck-activation
 ```
 
 ### Application Client
-🔥 TODO: Still JEE10 Platform based, fails to start the server.
- 
+* 27 tests, 2 minutes
 ```
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=ApplicationClientITest
+mvn clean install -Ptck -pl :tck-appclient
 ```
 
 ### Authentication
