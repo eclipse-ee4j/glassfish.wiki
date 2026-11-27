@@ -243,17 +243,10 @@ mvn clean install -Ptck -pl :tck-tags
 ```
 
 ### Persistence
-
+* 3814 (javatest) + 3 (cdi) tests, 10 minutes
 ```
-mvn clean install -Ptck -pl :tck-persistence-platform # 3814 (javatest) + 3 (cdi) tests, 10 minutes
-
-
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#appManaged # 1749 tests, 5-6 hours.
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#appManagedNoTx # 1887 tests, 5-6 hours.
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#pmServlet # 1895 tests, 96 minutes.
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#puServlet # 1885 tests, 2 hours.
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#stateful3 # 1749 tests, 2-3 hours.
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=PersistenceITest#stateless3 # 1897 tests, 160 minutes.
+mvn clean install -Ptck -pl :tck-persistence -Pcdi # 3 tests, 30 seconds
+mvn clean install -Ptck -pl :tck-persistence -Pjavatest # 3814 tests, 10 minutes
 ```
 
 ### REST
