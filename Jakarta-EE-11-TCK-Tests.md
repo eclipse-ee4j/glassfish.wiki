@@ -291,11 +291,9 @@ mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=WebservicesITest#webs
 
 ### Transactions
 
-🔥 TODO: Still based on JEE10 Platform
-
 ```
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=TransactionsITest#jta # 141 tests, 17 minutes.
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=TransactionsITest#xa # 66 tests, 10 minutes.
+mvn clean install -Ptck -pl :tck-transactions -Pfull,appclient # 29 tests, 2 minutes
+mvn clean install -Ptck -pl :tck-transactions -Pfull,javatest # 193 tests, 2 minutes
 ```
 
 ### Validation
