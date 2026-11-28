@@ -79,14 +79,16 @@ mvn clean install -Ptck -pl :tck-data -amd
 * This is a huge package, so we usually execute it per partes.
 * Tests which wait for timeout for a lot of time, are separated to standalone profiles.
 ```
-# 90 minutes, 903 tests, 1 error, 18 skipped, FIXME
+# 90 minutes, 903 tests
 # Overlaps with other tests
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,appclient
-# [ERROR]   ClientTest.initializationError » Deployment Could not deploy ejb3_bb_stateless_enventry.ear as ejb3_bb_stateless_enventry
-
-# 3 hours, 1012 tests, 1 error
+```
+```
+# ? hours, 586 tests
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bb
-# [ERROR]   ClientTest.initializationError » Deployment Could not deploy ejb3_bb_stateless_enventry.ear as ejb3_bb_stateless_enventry
+
+# ? hours, 91 tests
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbMdb
 
 # 40 tests, 15 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStatefulConcurrency
@@ -97,6 +99,10 @@ mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStatefulT
 # 6 tests, 54 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStatefulTimeoutDescriptor
 
+# 352 tests, ? minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStateless
+```
+```
 # 292 tests, 50 seconds
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteAppException
 
@@ -120,7 +126,8 @@ mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteStatefulTimeou
 
 # 11 tests, 92 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteStatefulTimeoutDescriptor
-
+```
+```
 # 228 tests, 26 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Misc
 
@@ -129,7 +136,8 @@ mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Timer
 
 # 1 test, 150 seconds
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Zombie
-
+```
+```
 # 40 tests, 21 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerBasic
 
