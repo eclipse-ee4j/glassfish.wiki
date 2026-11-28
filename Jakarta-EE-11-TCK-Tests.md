@@ -79,27 +79,27 @@ mvn clean install -Ptck -pl :tck-data -amd
 * This is a huge package, so we usually execute it per partes.
 * Tests which wait for timeout for a lot of time, are separated to standalone profiles.
 ```
-# 90 minutes, 903 tests
+# 903 tests, 90 minutes
 # Overlaps with other tests
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,appclient
 ```
 ```
-# ? hours, 586 tests
+# 586 tests, 65 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bb
 
-# ? hours, 91 tests
+# 91 tests, 33 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbMdb
 
-# 40 tests, 15 minutes
+# 40 tests, 19 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStatefulConcurrency
 
-# 6 tests, 54 minutes
+# 6 tests, 56 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStatefulTimeoutAnnotated
 
 # 6 tests, 54 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStatefulTimeoutDescriptor
 
-# 352 tests, ? minutes
+# 352 tests, 42 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStateless
 ```
 ```
