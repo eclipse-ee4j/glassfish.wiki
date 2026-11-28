@@ -88,14 +88,14 @@ mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,appclient
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bb
 # [ERROR]   ClientTest.initializationError » Deployment Could not deploy ejb3_bb_stateless_enventry.ear as ejb3_bb_stateless_enventry
 
-# 26 tests, 13 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbEjbLiteConcurrencyTimeout
+# 40 tests, 15 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStatefulConcurrency
 
 # 6 tests, 54 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbEjbLiteJspTimeoutAnnotated
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStatefulTimeoutAnnotated
 
 # 6 tests, 54 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbEjbLiteJspTimeoutDescriptor
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStatefulTimeoutDescriptor
 
 # 292 tests, 50 seconds
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteAppException
