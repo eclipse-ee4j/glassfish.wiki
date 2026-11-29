@@ -274,23 +274,18 @@ mvn clean install -Ptck -pl :tck-servlet
 ```
 
 ### SOAP Webservices
-
-🔥 TODO: Still based on JEE10 Platform.
-
+* 954 tests, 39 minutes
 ```
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=WebservicesITest#webservices12 # 242 tests, 96 minutes.
-mvn clean install -Ptck -pl :platform-tck-runner -Dit.test=WebservicesITest#webservices13 # 53 tests, 27 minutes.
+mvn clean install -Ptck -pl :tck-soap-download,:tck-soap
 ```
 
 ### Transactions
-
 ```
 mvn clean install -Ptck -pl :tck-transactions -Pfull,appclient # 29 tests, 2 minutes
 mvn clean install -Ptck -pl :tck-transactions -Pfull,javatest # 193 tests, 2 minutes
 ```
 
 ### Validation
-
 * 1049 tests, 3 minutes.
 ```
 mvn clean install -amd -Ptck -pl :tck-validation
