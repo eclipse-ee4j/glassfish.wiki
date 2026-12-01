@@ -1,11 +1,9 @@
 # Introduction
 
-🔥🔥🔥 WARNING: This file is actually updated until I remove this message. 🔥🔥🔥
-
 Watch these links: 
 * TCK 11 Project: https://github.com/orgs/jakartaee/projects/12/views/2
 * GlassFish TCK Runners repo issue: https://github.com/jakartaee/platform-tck/issues/1434
-* ...?
+* TCK CI: https://ci.eclipse.org/jakartaee-platform/job/JakartaEE-TCK/view/EFTL-Certification-Jobs-11/job/11/job/tck/job/eftl-jakartaeetck-run-full/
 
 All TCK tests can be executed directly from the GlassFish git repository (_IN PROGRESS, MANY WILL FAIL_).
 Prerequisities are:
