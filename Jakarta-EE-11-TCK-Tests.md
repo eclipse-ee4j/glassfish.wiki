@@ -179,8 +179,11 @@ mvn clean install -Ptck -pl :tck-mail
 ### Messaging
 ```
 mvn clean install -Ptck -pl :tck-messaging -Pjavatest # 1578 tests, 31 minutes
-mvn clean install -Ptck -pl :tck-messaging -Pappclient,core # 1221 tests, 58 minutes
-mvn clean install -Ptck -pl :tck-messaging -Pappclient,core20 # 458 tests, 48 minutes
+mvn clean install -Ptck -pl :tck-messaging -Pappclient,core-a # 63 tests, 6 minutes
+mvn clean install -Ptck -pl :tck-messaging -Pappclient,core-bc # 450 tests,  minutes
+mvn clean install -Ptck -pl :tck-messaging -Pappclient,core-dz # 708 tests,  minutes
+mvn clean install -Ptck -pl :tck-messaging -Pappclient,core20-acrs # 194 tests,  minutes
+mvn clean install -Ptck -pl :tck-messaging -Pappclient,core20-jm # 264 tests,  minutes
 mvn clean install -Ptck -pl :tck-messaging -Pappclient,ee # 187 tests, 16 minutes
 mvn clean install -Ptck -pl :tck-messaging -Pappclient,ee20 # 66 tests, 38 minutes
 ```
