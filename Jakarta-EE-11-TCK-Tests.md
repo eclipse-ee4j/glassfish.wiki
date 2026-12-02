@@ -126,22 +126,16 @@ mvn clean install -Ptck -pl :tck-expression-language-download,:tck-expression-la
 
 ### Faces
 ```
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pnew # 
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pnew #  tests, 49 minutes
 mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-maven # 22 tests, 2 minutes
 mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-application-ap # 175 tests, 11 minutes
 mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-application-qz # 70 tests, 11 minutes
-
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
-
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap # 2471 tests, 92 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-qz # 1890 tests, 59 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-con # 245 tests, 31 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-event # 137 tests, 13 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-fz # 247 tests, 11 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-spec # 161 tests, 15 minutes
 ```
 Or if you need to run just a part of it:
 ```
