@@ -78,92 +78,44 @@ mvn clean install -Ptck -pl :tck-data -amd
 * Tests which wait for timeout for a lot of time, are separated to standalone profiles.
 ```
 # All profiles in this block: 920 tests, 90 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,appclient30 # 254 tests
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,appclient30Stateful # 274 tests
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,appclient30Stateless # 370 tests
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,appclient30 # 254 tests, 50 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,appclient30Stateful # 274 tests, 15 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,appclient30Stateless # 370 tests, 18 minutes
 mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,appclient32 # 22 tests, 2 minutes
 ```
 ```
-# 586 tests, 65 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bb
-
-# 91 tests, 33 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbMdb
-
-# 40 tests, 19 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStatefulConcurrency
-
-# 6 tests, 56 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStatefulTimeoutAnnotated
-
-# 6 tests, 54 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStatefulTimeoutDescriptor
-
-# 352 tests, 16 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStateless
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bb # 586 tests, 65 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbMdb # 91 tests, 33 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStatefulConcurrency # 40 tests, 19 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStatefulTimeoutAnnotated # 6 tests, 56 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStatefulTimeoutDescriptor # 6 tests, 54 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30bbSessionStateless # 352 tests, 16 minutes
 ```
 ```
-# 292 tests, 50 seconds
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteAppException
-
-# 23 tests, 35 seconds
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteDataSource
-
-# 24 tests, 36 seconds
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteEnv
-
-# 1154 tests, 6 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteRest
-
-# 184 tests, 14 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteSingleton
-
-# 61 tests, 21 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteStatefulConcurrency
-
-# 11 tests, 91 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteStatefulTimeoutAnnotated
-
-# 11 tests, 92 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteStatefulTimeoutDescriptor
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteAppException # 292 tests, 50 seconds
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteDataSource # 23 tests, 35 seconds
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteEnv # 24 tests, 36 seconds
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteRest # 1154 tests, 6 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteSingleton # 184 tests, 14 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteStatefulConcurrency # 61 tests, 21 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteStatefulTimeoutAnnotated # 11 tests, 91 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30LiteStatefulTimeoutDescriptor # 11 tests, 92 minutes
 ```
 ```
-# 228 tests, 26 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Misc
-
-# 178 tests, 51 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Timer
-
-# 1 test, 150 seconds
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Zombie
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Misc # 228 tests, 26 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Timer # 178 tests, 51 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb30Zombie # 1 test, 150 seconds
 ```
 ```
-# 40 tests, 21 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerBasic
-
-# 60 tests, 8 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerInterceptor
-
-# 64 tests, 6 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerMisc
-
-# 36 tests, 17 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleAuto
-
-# 216 tests, 29 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleAutoDescriptorExpressionLifecycle
-
-# 160 tests, 41 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleExpire
-
-# 52 tests, 34 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleTx
-
-# 52 tests, 34 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleTxNonPersistent
-
-# 24 tests, 2 minutes
-mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32Misc
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerBasic # 40 tests, 21 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerInterceptor # 60 tests, 8 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerMisc # 64 tests, 6 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleAuto # 36 tests, 17 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleAutoDescriptorExpressionLifecycle # 216 tests, 29 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleExpire # 160 tests, 41 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleTx # 52 tests, 34 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32LiteTimerScheduleTxNonPersistent # 52 tests, 34 minutes
+mvn clean install -Ptck -pl :tck-enterprise-beans -Pfull,ejb32Misc # 24 tests, 2 minutes
 ```
 
 ### EL, Expression Language
@@ -174,8 +126,22 @@ mvn clean install -Ptck -pl :tck-expression-language-download,:tck-expression-la
 
 ### Faces
 ```
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pnew
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pnew # 
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-maven # 22 tests, 2 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-application-ap # 175 tests, 11 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-application-qz # 70 tests, 11 minutes
+
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap #  tests,  minutes
+
 ```
 Or if you need to run just a part of it:
 ```
