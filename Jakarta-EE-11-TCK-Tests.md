@@ -140,10 +140,10 @@ mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-a
 mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-qz # 1890 tests, 59 minutes
 
 
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-con # 245 tests, 31 minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-event # 137 tests, 13 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-con # 245 tests, 17 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-event # 137 tests, 8 minutes
 mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-fz # 247 tests, 11 minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-spec # 161 tests, 15 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-spec # 161 tests, 10 minutes
 ```
 Or if you need to run just a part of it:
 ```
