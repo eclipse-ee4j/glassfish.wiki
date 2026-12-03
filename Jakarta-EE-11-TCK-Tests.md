@@ -128,22 +128,17 @@ mvn clean install -Ptck -pl :tck-expression-language-download,:tck-expression-la
 ```
 mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pnew # 292 tests, 49 minutes
 mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-maven # 22 tests, 2 minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-application-ap # 175 tests, 11 minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-application-qz # 70 tests, 11 minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ab # 23 tests, 4 minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-html-am #  tests,  minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-html-nz #  tests,  minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ui-ao #  tests,  minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ui-pz #  tests,  minutes
-
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ap # 2471 tests, 92 minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-qz # 1890 tests, 59 minutes
-
-
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-con # 245 tests, 17 minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-event # 137 tests, 8 minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-fz # 247 tests, 11 minutes
-mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-spec # 161 tests, 10 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-application-ap # 175 tests, 11-33 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-application-qz # 70 tests, 10 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ab # 23 tests, 4-7 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-html-am # 1085 tests, 60 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-html-nz # 1365 tests, 67 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ui-ao # 968 tests, 30 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-component-ui-pz # 923 tests, 56 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-con # 245 tests, 15 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-event # 137 tests, 8-10 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-fz # 247 tests, 11-36 minutes
+mvn clean install -Ptck -pl :tck-faces-download,:tck-faces -Pold-ant-spec # 161 tests, 10-14 minutes
 ```
 Or if you need to run just a part of it:
 ```
@@ -179,12 +174,12 @@ mvn clean install -Ptck -pl :tck-mail
 ### Messaging
 ```
 mvn clean install -Ptck -pl :tck-messaging -Pjavatest # 1578 tests, 31 minutes
-mvn clean install -Ptck -pl :tck-messaging -Pappclient,core-a # 63 tests, 6 minutes
-mvn clean install -Ptck -pl :tck-messaging -Pappclient,core-bc # 450 tests,  minutes
-mvn clean install -Ptck -pl :tck-messaging -Pappclient,core-dz # 708 tests,  minutes
-mvn clean install -Ptck -pl :tck-messaging -Pappclient,core20-acrs # 194 tests,  minutes
-mvn clean install -Ptck -pl :tck-messaging -Pappclient,core20-jm # 264 tests,  minutes
-mvn clean install -Ptck -pl :tck-messaging -Pappclient,ee # 187 tests, 16 minutes
+mvn clean install -Ptck -pl :tck-messaging -Pappclient,core-a # 63 tests, 6-9 minutes
+mvn clean install -Ptck -pl :tck-messaging -Pappclient,core-bc # 450 tests, 34 minutes
+mvn clean install -Ptck -pl :tck-messaging -Pappclient,core-dz # 708 tests, 68 minutes
+mvn clean install -Ptck -pl :tck-messaging -Pappclient,core20-acrs # 194 tests, 19 minutes
+mvn clean install -Ptck -pl :tck-messaging -Pappclient,core20-jm # 264 tests, 54 minutes
+mvn clean install -Ptck -pl :tck-messaging -Pappclient,ee # 187 tests, 16-24 minutes
 mvn clean install -Ptck -pl :tck-messaging -Pappclient,ee20 # 66 tests, 38 minutes
 ```
 
